@@ -2,6 +2,15 @@
   "schema_version": 1,
   "runs": [
     {
+      "run_id": "2026-10-19",
+      "date": "2026-10-19",
+      "generated_at": "2026-10-19T18:33:50Z",
+      "is_light_run": true,
+      "top_summary": "",
+      "item_count": 0,
+      "items": []
+    },
+    {
       "run_id": "2026-10-18",
       "date": "2026-10-18",
       "generated_at": "2026-10-18T15:38:37Z",

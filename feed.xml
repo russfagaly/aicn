@@ -5,7 +5,21 @@
     <link>https://russfagaly.github.io/aicn/</link>
     <atom:link href="https://russfagaly.github.io/aicn/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A tracker of AI use in political campaigns, elections, and advocacy.</description>
-    <lastBuildDate>Fri, 27 Nov 2026 20:54:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 19:46:21 GMT</lastBuildDate>
+    <item>
+      <title>Postmortem of AI ads</title>
+      <link>https://npr.org/2026/11/27/nx-s1-6045833/postmortem-of-ai-ads</link>
+      <guid isPermaLink="false">f8e14289f1c385fa</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+      <description>NPR published a post-election analysis of AI-generated political ads used during the 2026 campaign cycle, examining how they performed and what practitioners learned from their use.</description>
+    </item>
+    <item>
+      <title>US report flags China use of AI personas in Taiwan local elections</title>
+      <link>https://nashvilleherald.com/news/279470946/us-report-flags-china-use-of-ai-personas-in-taiwan-local-elections</link>
+      <guid isPermaLink="false">3269398d111fb8eb</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>A US government report, citing Vanderbilt University research, found that China deployed AI-generated social media personas ahead of Taiwan's nine-in-one local elections to spread pro-Beijing narratives, representing a more sophisticated wave of AI-driven disinformation than previously documented.</description>
+    </item>
     <item>
       <title>Measuring Generative AI Content in Political Campaigns: Evidence of Rising Adoption and Non-Disclosure</title>
       <link>https://arxiv.org/html/2611.11658</link>
@@ -201,20 +215,6 @@
       <guid isPermaLink="false">0ad98fdd1204ebe8</guid>
       <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
       <description>A Katie Couric Media overview reports that AI-generated political ads are proliferating in the 2026 midterms, describing them as cheaper and harder for voters to detect than traditionally produced spots.</description>
-    </item>
-    <item>
-      <title>Meet Haystack: Social Listening Built for Democrats</title>
-      <link>https://highergroundlabs.com/haystack</link>
-      <guid isPermaLink="false">a05533bfa46b3d74</guid>
-      <pubDate>Sun, 25 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Higher Ground Labs has announced Haystack, an AI-native social listening platform designed for Democratic communicators to monitor what voters are seeing and saying on social media.</description>
-    </item>
-    <item>
-      <title>Democrats are betting GOP's AI ads on Talarico and others will backfire</title>
-      <link>https://washingtonpost.com/politics/2026/10/24/why-democrats-are-shunning-ai-videos-ads</link>
-      <guid isPermaLink="false">0249bf21529f0a8d</guid>
-      <pubDate>Sat, 24 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The Washington Post reports that Democratic campaigns are deliberately avoiding AI-generated video ads, betting that Republican use of such ads — including against candidates like Brian Talarico in Texas — will generate a backlash among voters skeptical of AI content.</description>
     </item>
   </channel>
 </rss>

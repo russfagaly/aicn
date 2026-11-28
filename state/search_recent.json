@@ -1,15 +1,5 @@
 {
   "runs": {
-    "2026-11-06": [
-      "AI Campaign Texts Reshape Voter Outreach in 2026 Elections",
-      "AI Companies Built 4 Defenses for the 2026 Midterms. Here's What Worked, What Didn't, and What Still Gets Through",
-      "Chamber of Progress circulates tech 'to-do list' for Democrats",
-      "Electric Twin launches AI research agent for rapid studies",
-      "Exclusive: Conservative group issues warning on AI",
-      "Field Report: How AI Is Being Used in the 2026 Midterms",
-      "Political Campaigns Are Using Generative AI for Conversations with Voters",
-      "Where AI money worked in the midterms"
-    ],
     "2026-11-07": [
       "AI PACs spent millions trying to shape Congress — here's how they fared",
       "AI in Political Campaigns 2026: Ads, Influencers, New Rules",
@@ -126,6 +116,10 @@
     ],
     "2026-11-27": [
       "US report warns of Chinese AI persona tactics targeting Taiwan elections"
+    ],
+    "2026-11-28": [
+      "2026 Election Portfolio Impact Report - Higher Ground Labs",
+      "AI companies' deceptive election ads show why Congress must scrutinize super PACs"
     ]
   },
   "schema_version": 1

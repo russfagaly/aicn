@@ -1,7 +1,60 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-27T20:54:44Z",
+  "generated_at": "2026-11-28T19:46:21Z",
   "runs": [
+    {
+      "run_id": "2026-11-28",
+      "date": "2026-11-28",
+      "generated_at": "2026-11-28T19:46:21Z",
+      "is_light_run": false,
+      "top_summary": "This run's most substantive on-topic item is an NPR postmortem on AI ads used in the 2026 cycle, offering practitioners a rare post-election look at what worked and what didn't. A US government report flagging China's use of AI-generated social media personas to influence Taiwan's local elections also qualifies, as it describes a concrete influence operation with named tactics. Everything else in this batch falls outside AICN's scope.",
+      "item_count": 2,
+      "candidates_reviewed": 13,
+      "rejection_counts": {
+        "no_ai": 5,
+        "not_political": 3,
+        "not_practical": 1,
+        "wrong_actor": 2
+      },
+      "items": [
+        {
+          "id": "f8e14289f1c385fa",
+          "title": "Postmortem of AI ads",
+          "url": "https://npr.org/2026/11/27/nx-s1-6045833/postmortem-of-ai-ads",
+          "source": "NPR Politics",
+          "source_domain": "npr.org",
+          "published": "2026-11-27",
+          "first_seen_run": "2026-11-28",
+          "category": "deployments_studies",
+          "summary": "NPR published a post-election analysis of AI-generated political ads used during the 2026 campaign cycle, examining how they performed and what practitioners learned from their use.",
+          "why_it_matters": "Post-election performance data on AI ad deployments is rare and directly actionable for campaign digital directors planning future cycles.",
+          "flags": [],
+          "discovery": {
+            "method": "feed",
+            "source_ref": "npr",
+            "confidence": "high"
+          }
+        },
+        {
+          "id": "3269398d111fb8eb",
+          "title": "US report flags China use of AI personas in Taiwan local elections",
+          "url": "https://nashvilleherald.com/news/279470946/us-report-flags-china-use-of-ai-personas-in-taiwan-local-elections",
+          "source": "nashvilleherald.com",
+          "source_domain": "nashvilleherald.com",
+          "published": "2026-11-28",
+          "first_seen_run": "2026-11-28",
+          "category": "deepfakes",
+          "summary": "A US government report, citing Vanderbilt University research, found that China deployed AI-generated social media personas ahead of Taiwan's nine-in-one local elections to spread pro-Beijing narratives, representing a more sophisticated wave of AI-driven disinformation than previously documented.",
+          "why_it_matters": "Documents a state-level adversarial use of AI persona networks in an active election context, with named research methodology that influence-operations practitioners and campaigns can study.",
+          "flags": [],
+          "discovery": {
+            "method": "search",
+            "source_ref": "gdelt",
+            "confidence": "low"
+          }
+        }
+      ]
+    },
     {
       "run_id": "2026-11-27",
       "date": "2026-11-27",
@@ -1385,15 +1438,6 @@
           }
         }
       ]
-    },
-    {
-      "run_id": "2026-10-19",
-      "date": "2026-10-19",
-      "generated_at": "2026-10-19T18:33:50Z",
-      "is_light_run": true,
-      "top_summary": "",
-      "item_count": 0,
-      "items": []
     }
   ]
 }
