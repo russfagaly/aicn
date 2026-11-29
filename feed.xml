@@ -5,7 +5,21 @@
     <link>https://russfagaly.github.io/aicn/</link>
     <atom:link href="https://russfagaly.github.io/aicn/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A tracker of AI use in political campaigns, elections, and advocacy.</description>
-    <lastBuildDate>Sat, 28 Nov 2026 19:46:21 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 20:10:49 GMT</lastBuildDate>
+    <item>
+      <title>Did Synthetic "Polls" Beat Real Surveys in the 2026 Senate Elections? No.</title>
+      <link>https://verasight.io/reports/synthetic-polls-vs-real-surveys-2026-midterms</link>
+      <guid isPermaLink="false">e257bc251f9f6045</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Verasight, a synthetic-polling firm, evaluated its own AI-generated "synthetic polls" against real survey results in the 2026 Senate elections and concluded the synthetic polls did not beat traditional surveys.</description>
+    </item>
+    <item>
+      <title>Digital Battlegrounds 2026: Search, Streaming, and AI in the Midterms</title>
+      <link>https://campaigninnovation.org/articles/digital-battlegrounds-2026-search-streaming-and-ai-in-the-midterms</link>
+      <guid isPermaLink="false">3ed99858a5934c87</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The Center for Campaign Innovation published a post-midterm review examining how campaigns used search, streaming, and AI tools across the 2026 election cycle.</description>
+    </item>
     <item>
       <title>Postmortem of AI ads</title>
       <link>https://npr.org/2026/11/27/nx-s1-6045833/postmortem-of-ai-ads</link>
@@ -201,20 +215,6 @@
       <guid isPermaLink="false">d4f888413a91a8fe</guid>
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
       <description>NPR reports that websites impersonating local news outlets are using ChatGPT to generate content boosting Democratic candidates in the 2026 midterms.</description>
-    </item>
-    <item>
-      <title>Why AI Chatbots Love Ballotpedia, and What Candidates Should Do About It</title>
-      <link>https://campaigntrend.com/why-ai-chatbots-love-ballotpedia-and-what-candidates-should-do-about-it</link>
-      <guid isPermaLink="false">e774bce863f2a8c8</guid>
-      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Ballotpedia's Leslie Graves explains why major AI chatbots frequently cite Ballotpedia as a primary source for candidate information, and outlines concrete steps campaigns can take to ensure their candidates' Ballotpedia profiles are accurate and optimized to influence AI-generated answers.</description>
-    </item>
-    <item>
-      <title>AI Is Reshaping Political Ads — and You Might Not Even Know It</title>
-      <link>https://katiecouric.com/news/politics-and-policy/ai-political-ads-midterms</link>
-      <guid isPermaLink="false">0ad98fdd1204ebe8</guid>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
-      <description>A Katie Couric Media overview reports that AI-generated political ads are proliferating in the 2026 midterms, describing them as cheaper and harder for voters to detect than traditionally produced spots.</description>
     </item>
   </channel>
 </rss>

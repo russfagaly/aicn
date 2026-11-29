@@ -2,6 +2,52 @@
   "schema_version": 1,
   "runs": [
     {
+      "run_id": "2026-10-20",
+      "date": "2026-10-20",
+      "generated_at": "2026-10-20T16:36:42Z",
+      "is_light_run": false,
+      "top_summary": "Republican-affiliated groups account for 88% of the $137 million spent on AI-generated political ads in the 2026 midterms, according to Wesleyan Media Project figures highlighted by IBTimes. A Campaigns & Elections op-ed warns that over-reliance on AI for creative and strategic work risks producing homogenized messaging, arguing that human expertise is needed to differentiate campaign output.",
+      "item_count": 2,
+      "items": [
+        {
+          "id": "dc0fae9fbb668d4b",
+          "title": "Is AI Reshaping the 2026 Midterms? $137 Million Spent on AI-Generated Political Ads",
+          "url": "https://ibtimes.sg/ai-reshaping-2026-midterms-137-million-spent-ai-generated-political-ads-95266",
+          "source": "IBTimes",
+          "source_domain": "ibtimes.sg",
+          "published": "2026-10-18",
+          "first_seen_run": "2026-10-20",
+          "category": "deployments_studies",
+          "summary": "IBTimes reports that Republican-affiliated groups account for 88% of the $137 million spent on AI-generated political ads in the 2026 midterms, adding a partisan breakdown to the Wesleyan Media Project figures already in circulation.",
+          "why_it_matters": "The partisan skew in AI ad production is a materially new detail beyond the top-line dollar figure already published, signaling where AI ad adoption is most concentrated in this cycle.",
+          "flags": [],
+          "discovery": {
+            "method": "search",
+            "source_ref": "broad_web_search",
+            "confidence": "medium"
+          }
+        },
+        {
+          "id": "511c4141a5d2b2df",
+          "title": "AI Makes Everything Look the Same. Here\u2019s How True Experts Stand Out",
+          "url": "https://campaignsandelections.com/voices/ai-makes-everything-look-the-same-heres-how-true-experts-stand-out",
+          "source": "Campaigns & Elections",
+          "source_domain": "campaignsandelections.com",
+          "published": "2026-10-20",
+          "first_seen_run": "2026-10-20",
+          "category": "analysis_oped",
+          "summary": "A Campaigns & Elections op-ed argues that campaigns and consultants over-relying on AI for creative and strategic work risk blending into a homogenized middle, and that differentiation requires human expertise layered on top of AI output.",
+          "why_it_matters": "Practitioner-level pushback on undifferentiated AI use offers a useful counterpoint to adoption enthusiasm, relevant to any campaign team evaluating how deeply to automate creative production.",
+          "flags": [],
+          "discovery": {
+            "method": "feed",
+            "source_ref": "campaigns-and-elections",
+            "confidence": "high"
+          }
+        }
+      ]
+    },
+    {
       "run_id": "2026-10-19",
       "date": "2026-10-19",
       "generated_at": "2026-10-19T18:33:50Z",

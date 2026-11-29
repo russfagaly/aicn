@@ -1,7 +1,60 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T19:46:21Z",
+  "generated_at": "2026-11-29T20:10:49Z",
   "runs": [
+    {
+      "run_id": "2026-11-29",
+      "date": "2026-11-29",
+      "generated_at": "2026-11-29T20:10:49Z",
+      "is_light_run": false,
+      "top_summary": "Verasight, a synthetic-polling vendor, published a self-critical post-election analysis finding that AI-generated \"synthetic polls\" did not outperform traditional surveys in the 2026 Senate races \u2014 a rare piece of vendor candor that sets a concrete benchmark for the method. Separately, the Center for Campaign Innovation released a broader review of digital tactics in the 2026 midterms, covering search, streaming, and AI adoption across campaigns.",
+      "item_count": 2,
+      "candidates_reviewed": 7,
+      "rejection_counts": {
+        "no_ai": 4,
+        "not_political": 1
+      },
+      "items": [
+        {
+          "id": "e257bc251f9f6045",
+          "title": "Did Synthetic \"Polls\" Beat Real Surveys in the 2026 Senate Elections? No.",
+          "url": "https://verasight.io/reports/synthetic-polls-vs-real-surveys-2026-midterms",
+          "source": "Verasight",
+          "source_domain": "verasight.io",
+          "published": "2026-11-18",
+          "first_seen_run": "2026-11-29",
+          "category": "polling_synthetic",
+          "summary": "Verasight, a synthetic-polling firm, evaluated its own AI-generated \"synthetic polls\" against real survey results in the 2026 Senate elections and concluded the synthetic polls did not beat traditional surveys.",
+          "why_it_matters": "Provides a concrete, real-election benchmark for silicon-sampling accuracy \u2014 practitioners and researchers can now weigh synthetic polling claims against an independent validation.",
+          "flags": [
+            "vendor_self_reported"
+          ],
+          "discovery": {
+            "method": "search",
+            "source_ref": "broad_web_search",
+            "confidence": "medium"
+          }
+        },
+        {
+          "id": "3ed99858a5934c87",
+          "title": "Digital Battlegrounds 2026: Search, Streaming, and AI in the Midterms",
+          "url": "https://campaigninnovation.org/articles/digital-battlegrounds-2026-search-streaming-and-ai-in-the-midterms",
+          "source": "Center for Campaign Innovation",
+          "source_domain": "campaigninnovation.org",
+          "published": "2026-11-29",
+          "first_seen_run": "2026-11-29",
+          "category": "deployments_studies",
+          "summary": "The Center for Campaign Innovation published a post-midterm review examining how campaigns used search, streaming, and AI tools across the 2026 election cycle.",
+          "why_it_matters": "A practitioner-facing retrospective from an established campaign-tech organization offers concrete takeaways on which digital and AI tactics were actually deployed and how.",
+          "flags": [],
+          "discovery": {
+            "method": "watchlist",
+            "source_ref": "entity:center-for-campaign-innovation",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
     {
       "run_id": "2026-11-28",
       "date": "2026-11-28",
@@ -1389,52 +1442,6 @@
             "method": "search",
             "source_ref": "gdelt",
             "confidence": "low"
-          }
-        }
-      ]
-    },
-    {
-      "run_id": "2026-10-20",
-      "date": "2026-10-20",
-      "generated_at": "2026-10-20T16:36:42Z",
-      "is_light_run": false,
-      "top_summary": "Republican-affiliated groups account for 88% of the $137 million spent on AI-generated political ads in the 2026 midterms, according to Wesleyan Media Project figures highlighted by IBTimes. A Campaigns & Elections op-ed warns that over-reliance on AI for creative and strategic work risks producing homogenized messaging, arguing that human expertise is needed to differentiate campaign output.",
-      "item_count": 2,
-      "items": [
-        {
-          "id": "dc0fae9fbb668d4b",
-          "title": "Is AI Reshaping the 2026 Midterms? $137 Million Spent on AI-Generated Political Ads",
-          "url": "https://ibtimes.sg/ai-reshaping-2026-midterms-137-million-spent-ai-generated-political-ads-95266",
-          "source": "IBTimes",
-          "source_domain": "ibtimes.sg",
-          "published": "2026-10-18",
-          "first_seen_run": "2026-10-20",
-          "category": "deployments_studies",
-          "summary": "IBTimes reports that Republican-affiliated groups account for 88% of the $137 million spent on AI-generated political ads in the 2026 midterms, adding a partisan breakdown to the Wesleyan Media Project figures already in circulation.",
-          "why_it_matters": "The partisan skew in AI ad production is a materially new detail beyond the top-line dollar figure already published, signaling where AI ad adoption is most concentrated in this cycle.",
-          "flags": [],
-          "discovery": {
-            "method": "search",
-            "source_ref": "broad_web_search",
-            "confidence": "medium"
-          }
-        },
-        {
-          "id": "511c4141a5d2b2df",
-          "title": "AI Makes Everything Look the Same. Here\u2019s How True Experts Stand Out",
-          "url": "https://campaignsandelections.com/voices/ai-makes-everything-look-the-same-heres-how-true-experts-stand-out",
-          "source": "Campaigns & Elections",
-          "source_domain": "campaignsandelections.com",
-          "published": "2026-10-20",
-          "first_seen_run": "2026-10-20",
-          "category": "analysis_oped",
-          "summary": "A Campaigns & Elections op-ed argues that campaigns and consultants over-relying on AI for creative and strategic work risk blending into a homogenized middle, and that differentiation requires human expertise layered on top of AI output.",
-          "why_it_matters": "Practitioner-level pushback on undifferentiated AI use offers a useful counterpoint to adoption enthusiasm, relevant to any campaign team evaluating how deeply to automate creative production.",
-          "flags": [],
-          "discovery": {
-            "method": "feed",
-            "source_ref": "campaigns-and-elections",
-            "confidence": "high"
           }
         }
       ]

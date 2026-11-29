@@ -1,14 +1,5 @@
 {
   "runs": {
-    "2026-11-07": [
-      "AI PACs spent millions trying to shape Congress — here's how they fared",
-      "AI in Political Campaigns 2026: Ads, Influencers, New Rules",
-      "Announcing HGL's Agentic AI Open Call Investments",
-      "Dems to Trump: 'Lawyer up'",
-      "How AI deepfakes are upending political advertising",
-      "Rebecca Cooke projected to unseat incumbent Derrick Van Orden",
-      "Where AI money worked in the midterms"
-    ],
     "2026-11-08": [
       "Field Report: How AI Is Being Used in the 2026 Midterms",
       "Political Campaigns Are Using Generative AI for Conversations with Voters",
@@ -120,6 +111,12 @@
     "2026-11-28": [
       "2026 Election Portfolio Impact Report - Higher Ground Labs",
       "AI companies' deceptive election ads show why Congress must scrutinize super PACs"
+    ],
+    "2026-11-29": [
+      "Did Synthetic \"Polls\" Beat Real Surveys in the 2026 Senate Elections? No.",
+      "Did the Democrats Get There First?",
+      "Digital Battlegrounds 2026: Search, Streaming, and AI in the Midterms",
+      "Inside Democrats' push to rein in AI-generated political ads"
     ]
   },
   "schema_version": 1

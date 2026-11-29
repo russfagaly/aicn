@@ -1293,6 +1293,18 @@
       ],
       "first_proposed": "2026-11-20",
       "status": "pending"
+    },
+    {
+      "id": "prop-entity-verasight",
+      "kind": "watchlist_entity",
+      "value": "Verasight",
+      "feed_url": null,
+      "rationale": "A synthetic-polling vendor that published a named self-evaluation of AI-generated polls vs. real surveys in a federal election — niche enough to track as a silicon-sampling player.",
+      "example_urls": [
+        "https://www.verasight.io/reports/synthetic-polls-vs-real-surveys-2026-midterms"
+      ],
+      "first_proposed": "2026-11-29",
+      "status": "pending"
     }
   ]
 }
