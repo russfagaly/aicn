@@ -1,11 +1,5 @@
 {
   "runs": {
-    "2026-11-08": [
-      "Field Report: How AI Is Being Used in the 2026 Midterms",
-      "Political Campaigns Are Using Generative AI for Conversations with Voters",
-      "Three questions that will define AI's political power",
-      "Where AI money worked in the midterms"
-    ],
     "2026-11-09": [
       "2026 Best Political Campaign Software for Local Elections",
       "How AI deepfakes are upending political advertising",
@@ -117,7 +111,8 @@
       "Did the Democrats Get There First?",
       "Digital Battlegrounds 2026: Search, Streaming, and AI in the Midterms",
       "Inside Democrats' push to rein in AI-generated political ads"
-    ]
+    ],
+    "2026-11-30": []
   },
   "schema_version": 1
 }
