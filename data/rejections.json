@@ -3,6 +3,198 @@
   "keep_days": 30,
   "rejections": [
     {
+      "run_id": "2026-12-02",
+      "reason": "wrong_actor",
+      "title": "Nvidia  bulldog  lawyer ran $10 million lobbying push for chip sales to China , overruling national security concerns",
+      "url": "https://cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying",
+      "source": "cbsnews.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "wrong_actor",
+      "title": "Congress Wants to Know What Jensen Huang Knew, and When",
+      "url": "https://wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when",
+      "source": "Wired (Politics)",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "not_political",
+      "title": "Turn Your Best Prompts Into AI Skills",
+      "url": "https://campaigntrend.com/turn-your-best-prompts-into-ai-skills",
+      "source": "Campaign Trend",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "Why a scrappy 2028 primary will help the Democratic Party",
+      "url": "https://dailykos.com/stories/2026/12/1/800136262/elections/scrappy-2028-primary-help-democrats",
+      "source": "dailykos.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
+      "url": "https://npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "What an Early Vote Is Worth to a Campaign",
+      "url": "https://campaignsandelections.com/voices/what-an-early-vote-is-worth-to-a-campaign",
+      "source": "Campaigns & Elections",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "Warren Buffett , legendary investor , dies at 96 - LocalNews8 . com",
+      "url": "https://localnews8.com/news/local-news/2026/12/01/warren-buffett-legendary-investor-dies-at-96",
+      "source": "localnews8.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "Vance tells Republicans to  stop licking our wound after losses and to address economic insecurity",
+      "url": "https://ksat.com/news/politics/2026/12/01/vance-tells-republicans-to-stop-licking-our-wounds-after-losses-and-to-address-economic-insecurity",
+      "source": "ksat.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "Vance tells Republicans to  stop licking our wound after losses",
+      "url": "https://wyff4.com/article/vance-alabama-college-speech-republicans/74581320",
+      "source": "wyff4.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "Vance lays out early 2028 pitch , signaling path beyond Trump",
+      "url": "https://hot96.com/2026/12/01/vance-lays-out-early-2028-pitch-signaling-path-beyond-trump",
+      "source": "hot96.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "Ups and downs for Chairman Xi",
+      "url": "https://batonrougepost.com/news/279476155/ups-and-downs-for-chairman-xi",
+      "source": "batonrougepost.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
+      "url": "https://npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "Supreme Court  tackles its latest gun controversy in test of AR-15-style weapon bans",
+      "url": "https://npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "Starting Gun Fires in Race to Succeed Schumer",
+      "url": "https://washingtonsun.com/congress/chuck-schumer-race-successor-majority-leader-2028",
+      "source": "NOTUS",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
+      "url": "https://npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "Senate Democrats go with Schumer over Van Hollen for majority leader",
+      "url": "https://npr.org/2026/12/01/nx-s1-6058295/senate-democrats-go-with-schumer-over-van-hollen-for-majority-leader",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "Run for Something President and Co-Founder to Step Down Next Year",
+      "url": "https://campaignsandelections.com/industry-news/run-for-something-president-and-co-founder-to-step-down-next-year",
+      "source": "Campaigns & Elections",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
+      "url": "https://npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "Following Historic Midterm Organizing Effort, NGP VAN Launches \"Organizing Academy\" to Invest in Next Generation of Democratic Organizers",
+      "url": "https://prnewswire.com/news-releases/following-historic-midterm-organizing-effort-ngp-van-launches-organizing-academy-to-invest-in-next-generation-of-democratic-organizers-302933773.html",
+      "source": "PR Newswire",
+      "discovery": "watchlist"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "Deputy chief of staff to Harry Reid discusses the vote on Democratic Senate leadership",
+      "url": "https://npr.org/2026/12/01/nx-s1-6060138/deputy-chief-of-staff-to-harry-reid-discusses-the-vote-on-democratic-senate-leadership",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "Chuck Schumer elected Senate majority leader",
+      "url": "https://npr.org/2026/12/01/nx-s1-6060276/chuck-schumer-elected-senate-majority-leader",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "China : Why Xi Jinping Purged Chen Jining",
+      "url": "https://foreignpolicy.com/2026/12/01/china-xi-jinping-purge-chen-jining-ccp-politburo-paranoia",
+      "source": "foreignpolicy.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
+      "url": "https://npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-02",
+      "reason": "no_ai",
+      "title": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
+      "url": "https://npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
       "run_id": "2026-11-30",
       "reason": "wrong_actor",
       "title": "Anthropic has found a theoretical way to crack advanced encryption",
@@ -3511,326 +3703,6 @@
       "reason": "no_ai",
       "title": "'Messy,' 'divided' and 'scary': swing voters rate the country ahead of Election Day",
       "url": "https://npr.org/2026/11/03/nx-s1-6014577/swing-voters-midterm-elections-voting-trump",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-02",
-      "reason": "not_political",
-      "title": "LeadingResponse Launches FetchIQ, a New Growth Management Platform",
-      "url": "https://finance.yahoo.com/media-advertising/articles/leadingresponse-launches-fetchiq-growth-management-140000287.html",
-      "source": "Yahoo Finance",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-02",
-      "reason": "not_political",
-      "title": "Do you know signs of a stroke? BE FAST are the words to remember",
-      "url": "https://npr.org/2026/11/01/nx-s1-6025502/stroke-acronym-be-fast",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-02",
-      "reason": "no_ai",
-      "title": "‘We Caulked It’: Trump Delivers His Midterms Closing Message",
-      "url": "https://washingtonsun.com/whitehouse/trump-speech-reflecting-pool-closing-midterms-remarks",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-02",
-      "reason": "no_ai",
-      "title": "When it comes to election pressure, this year's Georgia or Michigan could be anywhere",
-      "url": "https://npr.org/2026/11/02/nx-s1-5989648/midterm-voting-election-pressure",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-02",
-      "reason": "no_ai",
-      "title": "What Vance's midterm push reveals about his potential 2028 bid",
-      "url": "https://npr.org/2026/11/02/nx-s1-6023159/what-vances-midterm-push-reveals-about-his-potential-2028-bid",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-02",
-      "reason": "no_ai",
-      "title": "Two economists studied California's billionaire tax. They reached wildly different conclusions",
-      "url": "https://npr.org/sections/planet-money/2026/11/02/g-s1-151009/two-economists-studied-californias-billionaire-tax-they-reached-wildly-different-conclusions",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-02",
-      "reason": "no_ai",
-      "title": "My Journey to the Center of America’s Political Spam Text Hell",
-      "url": "https://wired.com/story/my-journey-to-the-center-of-americas-political-spam-text-hell",
-      "source": "Wired (Politics)",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-02",
-      "reason": "no_ai",
-      "title": "Judge accuses DOJ of 'weaponization,' tosses case against ex-FBI officials",
-      "url": "https://npr.org/2026/11/02/g-s1-151242/judge-tosses-case-fbi-officials-hunter-biden",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-02",
-      "reason": "no_ai",
-      "title": "Is America really that polarized? The answer might be a surprise",
-      "url": "https://npr.org/2026/11/02/nx-s1-6003534/us-political-polarization-research-trump",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-02",
-      "reason": "no_ai",
-      "title": "Here’s How the Trump Administration Is Trying to Undermine the Election",
-      "url": "https://wired.com/story/the-trump-administration-is-wreaking-havoc-on-the-electoral-system-before-the-midterms",
-      "source": "Wired (Politics)",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-02",
-      "reason": "no_ai",
-      "title": "Haley Stevens backs Mike Rogers. And, Gulf states brace for potential attack on Iran",
-      "url": "https://npr.org/2026/11/02/g-s1-151215/up-first-newsletter-michigan-senate-iran-war-supreme-court-colorado-catholic-church",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-02",
-      "reason": "no_ai",
-      "title": "Four Key Questions for Political Pros Before Election Day",
-      "url": "https://campaignsandelections.com/industry-news/four-key-questions-for-political-pros-before-election-day",
-      "source": "Campaigns & Elections",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-02",
-      "reason": "no_ai",
-      "title": "DOJ asks for Supreme Court to intervene on California ballot demands",
-      "url": "https://npr.org/2026/11/02/nx-s1-6023802/supreme-court-california-voting-ballots-trump",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-02",
-      "reason": "no_ai",
-      "title": "A Right-Wing Think Tank Has a Plan to Prevent Democrats From Being Seated in Congress",
-      "url": "https://wired.com/story/a-right-wing-think-tank-has-a-plan-to-prevent-democrats-from-being-seated-in-congress",
-      "source": "Wired (Politics)",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-02",
-      "reason": "no_ai",
-      "title": "6 things to watch for on election night",
-      "url": "https://npr.org/2026/11/02/nx-s1-6025451/midterms-what-to-watch-election-night",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "wrong_actor",
-      "title": "What Democrats Can Learn From New York’s Data Center Moratorium",
-      "url": "https://wired.com/story/what-democrats-can-learn-new-york-data-center-moratorium",
-      "source": "Wired (Politics)",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "wrong_actor",
-      "title": "Politics chat: Data centers are on everyone's minds going into Election Day",
-      "url": "https://npr.org/2026/11/01/nx-s1-6023270/politics-chat-data-centers-are-on-everyones-minds-going-into-election-day",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "wrong_actor",
-      "title": "Data centers fuel $173 million midterm ad war",
-      "url": "https://axios.com/2026/10/31/data-center-hot-spots-ads-2028",
-      "source": "Axios",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "wrong_actor",
-      "title": "Behind the Curtain: OpenAI's post-election power play",
-      "url": "https://axios.com/2026/11/01/scoop-openai-post-midterm-policy",
-      "source": "Axios",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "wrong_actor",
-      "title": "AI data center backlash shapes 2026 midterm elections",
-      "url": "https://axios.com/2026/10/31/ai-booms-political-reckoning",
-      "source": "Axios",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "not_political",
-      "title": "Maryland Football Loses to Illinois, 20-17",
-      "url": "https://washingtonsun.com/sports/colleges/maryland-football-loses-to-illinois-20-17",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "not_political",
-      "title": "D.C. United Loses to Columbus Crew, 3-0, in Fifth Consecutive Loss",
-      "url": "https://washingtonsun.com/sports/united/dc-loses-to-columbus-crew-fifth-loss",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "What's it like to run for Congress when the odds are stacked heavily against you?",
-      "url": "https://npr.org/2026/11/01/nx-s1-5995461/midterm-elections-noncompetitive-districts",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "What NPR's senior political correspondent is watching for on Election Night",
-      "url": "https://npr.org/2026/11/01/nx-s1-6019709/what-nprs-senior-political-correspondent-is-watching-for-on-election-night",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "Trump thanks supporters for the memories in final campaign stops for 2026 midterms",
-      "url": "https://npr.org/2026/11/01/nx-s1-6022128/trump-rally-2026-midterms-republicans",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "Troops ‘Can’t Feel Genuinely Safe’ as Trump Weighs Iran Escalation",
-      "url": "https://washingtonsun.com/defense/troops-cant-feel-genuinely-safe-as-trump-weighs-iran-escalation",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "Supreme Court hears religious freedom case centered on universal pre-K program",
-      "url": "https://npr.org/2026/11/01/nx-s1-6000367/supreme-court-colorado-catholic-preschool-religious-freedom-lgbtq",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "Sen. Chris Murphy Hospitalized After a Stroke",
-      "url": "https://washingtonsun.com/congress/senator-chris-murphy-stroke-johns-hopkins-hospital",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "Living with high prices in Virginia's 1st Congressional District",
-      "url": "https://npr.org/2026/11/01/nx-s1-5945628/living-with-high-prices-in-virginias-1st-congressional-district",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "Judge Throws Out Trump's Suit Against the Wall Street Journal Over Epstein Letter",
-      "url": "https://washingtonsun.com/legal/judge-throws-out-trump-epstein-letter-suit-wall-street-journal",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "It's ACA open enrollment time. Here are the changes for health insurance shoppers",
-      "url": "https://npr.org/2026/11/01/nx-s1-6023423/aca-open-enrollment-health-insurance",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "Inside the Effort to Get Americans in Canada to Vote",
-      "url": "https://washingtonsun.com/campaigns/americans-abroad-canada-voting-midterms",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "How Gen Z Republicans running for Congress are thinking about the future of the party",
-      "url": "https://npr.org/2026/11/01/nx-s1-5946869/midterm-elections-gen-z-republicans",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "Here's how to watch election night as the polls close, hour-by-hour",
-      "url": "https://npr.org/2026/11/01/g-s1-149978/midterms-election-night",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "Haley Stevens Is Making Herself Michigan’s Main Character",
-      "url": "https://washingtonsun.com/campaigns/haley-stevens-michigan-senate-general-election",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "Haley Stevens Breaks With Her Party to Back Republican Mike Rogers",
-      "url": "https://washingtonsun.com/campaigns/haley-stevens-event-mike-rogers",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "FBI Blames North Korea for Stolen Billions From Binance in Biggest Hack in History",
-      "url": "https://washingtonsun.com/legal/fbi-blames-north-korea-binance-hack",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "California’s Scott Wiener and a Super PAC Are Hit With FEC Complaint by Former Rival",
-      "url": "https://washingtonsun.com/influence/scott-wiener-fec-complaint-former-rival",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "Alaska Officials Urge Judge to Dismiss Trump Administration’s Certification Lawsuit",
-      "url": "https://washingtonsun.com/legal/alaska-officials-urge-judge-to-dismiss-trump-administration-certification-lawsuit",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-01",
-      "reason": "no_ai",
-      "title": "'Grasping at straws': Judge dismisses Trump suit against Wall Street Journal over Epstein letter",
-      "url": "https://npr.org/2026/11/01/nx-s1-6025342/judge-dismisses-trump-suit-against-wall-street-journal-epstein-letter",
       "source": "NPR Politics",
       "discovery": "feed"
     }
