@@ -1,14 +1,5 @@
 {
   "runs": {
-    "2026-11-11": [
-      "AI Campaign Strategy Tools Are Reshaping 2026 Elections: What Every Campaign Needs to Know",
-      "AI Has Taken Over the 2026 Campaign Trail, and the Rules Are Still Being Written",
-      "AI-generated political ads spiked in 2026, but campaigns still prioritized other means of messaging",
-      "Agentic AI and Voter Data Platforms: 2026 Campaign Tech",
-      "Campaigning for Hearts, Minds, and Models",
-      "FullPAC Launches GOTV AI, the Campaign Strategy Platform Built on the Record of American Elections",
-      "How AI is changing political campaigns and voter targeting in Minnesota"
-    ],
     "2026-11-12": [
       "AI is changing what political campaigns say, and who gets to hear it",
       "L2 and IVC Media Launch Voter Count, an AI Agent That Answers Plain-English Questions About the National Voter File",
@@ -104,7 +95,8 @@
     "2026-12-02": [
       "Following Historic Midterm Organizing Effort, NGP VAN Launches \"Organizing Academy\" to Invest in Next Generation of Democratic Organizers",
       "Supermetrics AI campaign tool gains ChatGPT Ads, its 7th ad platform"
-    ]
+    ],
+    "2026-12-03": []
   },
   "schema_version": 1
 }
