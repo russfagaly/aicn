@@ -1,12 +1,5 @@
 {
   "runs": {
-    "2026-11-12": [
-      "AI is changing what political campaigns say, and who gets to hear it",
-      "L2 and IVC Media Launch Voter Count, an AI Agent That Answers Plain-English Questions About the National Voter File",
-      "Meet Haystack: Social Listening Built for Democrats",
-      "Meet the 5 Democrats poised to shake up Washington's AI safety debate",
-      "Supermetrics AI campaign tool gains ChatGPT Ads, its 7th ad platform"
-    ],
     "2026-11-13": [
       "Campaigning for Hearts, Minds, and Models",
       "ChatGPT provided Democracy Works info to voters more than 16 million times this cycle",
@@ -96,7 +89,11 @@
       "Following Historic Midterm Organizing Effort, NGP VAN Launches \"Organizing Academy\" to Invest in Next Generation of Democratic Organizers",
       "Supermetrics AI campaign tool gains ChatGPT Ads, its 7th ad platform"
     ],
-    "2026-12-03": []
+    "2026-12-03": [],
+    "2026-12-04": [
+      "Did Synthetic \"Polls\" Beat Real Surveys in the 2026 Senate Elections? No.",
+      "Exclusive: Rep-elect Wiener urges \"very strong action\" on AI in new Congress"
+    ]
   },
   "schema_version": 1
 }
