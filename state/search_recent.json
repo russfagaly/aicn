@@ -1,14 +1,5 @@
 {
   "runs": {
-    "2026-11-13": [
-      "Campaigning for Hearts, Minds, and Models",
-      "ChatGPT provided Democracy Works info to voters more than 16 million times this cycle",
-      "Electric Twin launches AI research agent for rapid studies",
-      "How AI firms OpenAI, Anthropic are monitoring Election Day misuse",
-      "How Voter Data Platforms Are Being Transformed by Agentic AI in 2026 Campaign Tech",
-      "Political campaigns spent $187 million promoting AI-generated ads in the 2026 midterms. Did they work?",
-      "Three questions that will define AI's political power"
-    ],
     "2026-11-14": [
       "Concerns 'watershed' moment for AI electioneering could further erode trust",
       "How Democrats are combining affordability with AI",
@@ -93,7 +84,8 @@
     "2026-12-04": [
       "Did Synthetic \"Polls\" Beat Real Surveys in the 2026 Senate Elections? No.",
       "Exclusive: Rep-elect Wiener urges \"very strong action\" on AI in new Congress"
-    ]
+    ],
+    "2026-12-05": []
   },
   "schema_version": 1
 }
