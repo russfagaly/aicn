@@ -1,12 +1,5 @@
 {
   "runs": {
-    "2026-11-14": [
-      "Concerns 'watershed' moment for AI electioneering could further erode trust",
-      "How Democrats are combining affordability with AI",
-      "Meet Haystack: Social Listening Built for Democrats",
-      "TSUNAMI! Part Two: The Price of Being Sold Out",
-      "To persuade voters, campaigns and PACs make their own news brands"
-    ],
     "2026-11-15": [
       "Field Report: How AI Is Being Used in the 2026 Midterms",
       "Grassroots Analytics Acquired Quiller; Both Teams on Hiring Spree Post-Election"
@@ -85,7 +78,11 @@
       "Did Synthetic \"Polls\" Beat Real Surveys in the 2026 Senate Elections? No.",
       "Exclusive: Rep-elect Wiener urges \"very strong action\" on AI in new Congress"
     ],
-    "2026-12-05": []
+    "2026-12-05": [],
+    "2026-12-06": [
+      "Inside Democrats' push to rein in AI-generated political ads",
+      "Ready to Govern: HGL Portfolio Technologies for Transition Teams"
+    ]
   },
   "schema_version": 1
 }
