@@ -5,7 +5,21 @@
     <link>https://russfagaly.github.io/aicn/</link>
     <atom:link href="https://russfagaly.github.io/aicn/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A tracker of AI use in political campaigns, elections, and advocacy.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 20:05:38 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:36:35 GMT</lastBuildDate>
+    <item>
+      <title>Meet Baraza: Campaign Operating Infrastructure for Every Race</title>
+      <link>https://highergroundlabs.com/meet-baraza-campaign-operating-infrastructure-for-every-race</link>
+      <guid isPermaLink="false">a31e712d82da19fa</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Higher Ground Labs profiled Baraza, a campaign operating platform designed to consolidate fundraising, voter outreach, and operations into one affordable tool, with agentic AI and election forecasting capabilities built on top.</description>
+    </item>
+    <item>
+      <title>Meet Context: See Past Your Own Feed</title>
+      <link>https://highergroundlabs.com/context-founder-feature</link>
+      <guid isPermaLink="false">53e599dc1e9c6f76</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Higher Ground Labs featured Context, a tool that monitors the broader political internet to surface emerging narratives for Democratic campaigns and organizations before those narratives reach their own feeds.</description>
+    </item>
     <item>
       <title>Did Synthetic "Polls" Beat Real Surveys in the 2026 Senate Elections? No.</title>
       <link>https://verasight.io/reports/synthetic-polls-vs-real-surveys-2026-midterms</link>
@@ -201,20 +215,6 @@
       <guid isPermaLink="false">e5fca2e98e9e5426</guid>
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
       <description>CBS News reports that campaigns in the 2026 midterms are using AI-powered texting platforms to conduct voter outreach at scale, with some programs designed not just for listening but for persuasion.</description>
-    </item>
-    <item>
-      <title>AI-powered robocalls attack Talarico on data centers</title>
-      <link>https://cnn.com/2026/10/29/politics/ai-robocalls-talarico-data-centers-kfile</link>
-      <guid isPermaLink="false">c6c3bfc69b70dc12</guid>
-      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
-      <description>CNN's KFile reports that AI-powered robocalls targeting Texas candidate Brian Talarico attacked him on the issue of data centers, a distinct deployment from the broader Republican AI ad strategy previously reported.</description>
-    </item>
-    <item>
-      <title>Websites pretending to be local news are boosting Democratic candidates</title>
-      <link>https://npr.org/2026/10/30/nx-s1-6014548/midterms-chatgpt-local-news-democrats</link>
-      <guid isPermaLink="false">d4f888413a91a8fe</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-      <description>NPR reports that websites impersonating local news outlets are using ChatGPT to generate content boosting Democratic candidates in the 2026 midterms.</description>
     </item>
   </channel>
 </rss>

@@ -1,9 +1,5 @@
 {
   "runs": {
-    "2026-11-15": [
-      "Field Report: How AI Is Being Used in the 2026 Midterms",
-      "Grassroots Analytics Acquired Quiller; Both Teams on Hiring Spree Post-Election"
-    ],
     "2026-11-16": [],
     "2026-11-17": [
       "How AI deepfakes are upending political advertising",
@@ -82,6 +78,11 @@
     "2026-12-06": [
       "Inside Democrats' push to rein in AI-generated political ads",
       "Ready to Govern: HGL Portfolio Technologies for Transition Teams"
+    ],
+    "2026-12-07": [
+      "2026 Election Portfolio Impact Report - Higher Ground Labs",
+      "AI in Politics 2026: Deepfakes, Super PACs, and Midterms",
+      "Can AI join the political focus group? A study weighs the risks"
     ]
   },
   "schema_version": 1

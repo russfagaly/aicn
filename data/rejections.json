@@ -3,6 +3,102 @@
   "keep_days": 30,
   "rejections": [
     {
+      "run_id": "2026-12-07",
+      "reason": "wrong_actor",
+      "title": "Nvidia CEO faces hearing with House Intelligence Committee",
+      "url": "https://npr.org/2026/12/07/nx-s1-6065244/nvidia-ceo-faces-hearing-with-house-intelligence-committee",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-07",
+      "reason": "wrong_actor",
+      "title": "FEC on the Cusp of Regaining Quorum as Senate Prepares to Vote",
+      "url": "https://campaignsandelections.com/industry-news/fec-on-the-cusp-of-regaining-quorum-as-senate-prepares-to-vote",
+      "source": "Campaigns & Elections",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-07",
+      "reason": "wrong_actor",
+      "title": "Can AI join the political focus group? A study weighs the risks",
+      "url": "https://phys.org/news/2026-12-ai-political-focus-group.html",
+      "source": "Phys.org",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-07",
+      "reason": "wrong_actor",
+      "title": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
+      "url": "https://npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-07",
+      "reason": "no_ai",
+      "title": "What DSA-backed lawmakers might learn from the rise of Alexandria Ocasio-Cortez",
+      "url": "https://npr.org/2026/12/07/nx-s1-5946873/what-dsa-backed-lawmakers-might-learn-from-the-rise-of-alexandria-ocasio-cortez",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-07",
+      "reason": "no_ai",
+      "title": "Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months",
+      "url": "https://wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months",
+      "source": "Wired (Politics)",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-07",
+      "reason": "no_ai",
+      "title": "Trump wants to fund his arch with TikTok settlement money. Critics call it illegal",
+      "url": "https://npr.org/2026/12/07/nx-s1-6067974/trump-arch-tiktok-settlement-money",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-07",
+      "reason": "no_ai",
+      "title": "Senator Schumer announces plans to retire",
+      "url": "https://npr.org/2026/12/06/nx-s1-6067262/senator-schumer-announces-plans-to-retire",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-07",
+      "reason": "no_ai",
+      "title": "Republican Senate Campaign Arm Is Auditing its Election Spending",
+      "url": "https://washingtonsun.com/campaigns/nrsc-campaign-2026-midterm-audit",
+      "source": "NOTUS",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-07",
+      "reason": "no_ai",
+      "title": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
+      "url": "https://npr.org/2026/12/07/nx-s1-6027719/gulf-of-america-trump-alabama-public-radio-wbhm",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-07",
+      "reason": "no_ai",
+      "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
+      "url": "https://npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-07",
+      "reason": "no_ai",
+      "title": "Death penalty trial for gunman in Buffalo supermarket mass shooting begins",
+      "url": "https://npr.org/2026/12/07/nx-s1-6067280/death-penalty-trial-for-gunman-in-buffalo-supermarket-mass-shooting-begins",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
       "run_id": "2026-12-06",
       "reason": "not_political",
       "title": "Maryland Opens Big Ten Play With a 66-65 Upset of Ohio State",
@@ -2833,126 +2929,6 @@
       "url": "https://wokv.com/news/business/house-democrats-will/IRDH4Q6OBM3JHCUTF46ZL45FI4",
       "source": "wokv.com",
       "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-07",
-      "reason": "wrong_actor",
-      "title": "AI PACs spent millions trying to shape Congress — here's how they fared",
-      "url": "https://techcrunch.com/2026/11/04/ai-pacs-spent-millions-trying-to-shape-congress-heres-how-they-fared",
-      "source": "TechCrunch",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-07",
-      "reason": "not_political",
-      "title": "The Duality of Trae Young",
-      "url": "https://washingtonsun.com/sports/wizards/trae-young-wizards-hawks-atlanta",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-07",
-      "reason": "no_ai",
-      "title": "What to know about Gina Hinojosa, Texas' first Latina governor-elect",
-      "url": "https://npr.org/2026/11/06/nx-s1-6030822/what-to-know-about-gina-hinojosa-texas-first-latina-governor-elect",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-07",
-      "reason": "no_ai",
-      "title": "Week in Politics: Trump taps Miller for chief of staff; doubles down on Trumpism",
-      "url": "https://npr.org/2026/11/07/nx-s1-6030908/week-in-politics-trump-taps-miller-for-chief-of-staff-doubles-down-on-trumpism",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-07",
-      "reason": "no_ai",
-      "title": "Rebecca Cooke projected to unseat incumbent Derrick Van Orden",
-      "url": "https://thehill.com/homenews/campaign/6175753-cooke-wins-wisconsin-house-race",
-      "source": "The Hill",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-07",
-      "reason": "no_ai",
-      "title": "Ousted Paraguayan president appears before prosecutors",
-      "url": "https://npr.org/2026/11/07/nx-s1-6033373/paraguay-president-ousted-bank-collapse",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-07",
-      "reason": "no_ai",
-      "title": "How the new Senate majority shifts control over the federal judiciary",
-      "url": "https://npr.org/2026/11/07/nx-s1-6032757/how-the-new-senate-majority-shifts-control-over-the-federal-judiciary",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-07",
-      "reason": "no_ai",
-      "title": "How Stephen Miller Schemed His Way to the Top",
-      "url": "https://wired.com/story/how-stephen-miller-schemed-his-way-to-the-top",
-      "source": "Wired (Politics)",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-07",
-      "reason": "no_ai",
-      "title": "GOP's lame-duck clock is ticking",
-      "url": "https://npr.org/2026/11/07/nx-s1-6032594/gops-lame-duck-clock-is-ticking",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-07",
-      "reason": "no_ai",
-      "title": "Dems to Trump: 'Lawyer up'",
-      "url": "https://punchbowl.news/article/washington/dems-tell-trump-to-lawyer-up",
-      "source": "Punchbowl News",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-07",
-      "reason": "no_ai",
-      "title": "Defiance Mayor Mike McCann on how Republicans can regroup after midterm losses",
-      "url": "https://npr.org/2026/11/07/nx-s1-6029755/defiance-mayor-mike-mccann-on-how-republicans-can-regroup-after-midterm-losses",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-07",
-      "reason": "no_ai",
-      "title": "Deb Haaland's New Mexico challenge",
-      "url": "https://npr.org/2026/11/07/nx-s1-5995646/deb-haalands-new-mexico-challenge",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-07",
-      "reason": "no_ai",
-      "title": "Border shift: Hispanic voters drive Texas' historic flip to blue",
-      "url": "https://npr.org/2026/11/07/nx-s1-6030994/border-shift-hispanic-voters-drive-texas-historic-flip-to-blue",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-07",
-      "reason": "no_ai",
-      "title": "An unexpected activist emerged to help block a $5 billion data center in Maryland",
-      "url": "https://npr.org/2026/11/07/nx-s1-6007770/data-centers-activist-moratorium",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-07",
-      "reason": "no_ai",
-      "title": "American democracy was a big winner in the midterms",
-      "url": "https://npr.org/2026/11/06/nx-s1-6029750/american-democracy-was-a-big-winner-in-the-midterms",
-      "source": "NPR Politics",
-      "discovery": "feed"
     }
   ]
 }

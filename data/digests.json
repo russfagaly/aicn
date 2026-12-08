@@ -1,7 +1,62 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T20:05:38Z",
+  "generated_at": "2026-12-08T01:36:35Z",
   "runs": [
+    {
+      "run_id": "2026-12-07",
+      "date": "2026-12-07",
+      "generated_at": "2026-12-08T01:36:35Z",
+      "is_light_run": false,
+      "top_summary": "Higher Ground Labs has spotlighted two Democratic campaign tools worth watching: Baraza, an all-in-one campaign operating platform that layers agentic AI and election forecasting on top of fundraising and outreach, and Context, a narrative-monitoring tool that gives Democratic campaigns visibility into political internet activity beyond their own feeds. These vendor announcements are the most actionable developments in this run for campaign practitioners.",
+      "item_count": 2,
+      "candidates_reviewed": 14,
+      "rejection_counts": {
+        "no_ai": 8,
+        "wrong_actor": 4
+      },
+      "items": [
+        {
+          "id": "a31e712d82da19fa",
+          "title": "Meet Baraza: Campaign Operating Infrastructure for Every Race",
+          "url": "https://highergroundlabs.com/meet-baraza-campaign-operating-infrastructure-for-every-race",
+          "source": "Higher Ground Labs (blog)",
+          "source_domain": "highergroundlabs.com",
+          "published": "2026-12-07",
+          "first_seen_run": "2026-12-07",
+          "category": "vendor_moves",
+          "summary": "Higher Ground Labs profiled Baraza, a campaign operating platform designed to consolidate fundraising, voter outreach, and operations into one affordable tool, with agentic AI and election forecasting capabilities built on top.",
+          "why_it_matters": "An integrated AI-powered campaign stack aimed at down-ballot races could lower the barrier to sophisticated targeting and operations for resource-constrained campaigns.",
+          "flags": [
+            "vendor_self_reported"
+          ],
+          "discovery": {
+            "method": "feed",
+            "source_ref": "higher-ground-labs",
+            "confidence": "high"
+          }
+        },
+        {
+          "id": "53e599dc1e9c6f76",
+          "title": "Meet Context: See Past Your Own Feed",
+          "url": "https://highergroundlabs.com/context-founder-feature",
+          "source": "Higher Ground Labs (blog)",
+          "source_domain": "highergroundlabs.com",
+          "published": "2026-12-07",
+          "first_seen_run": "2026-12-07",
+          "category": "vendor_moves",
+          "summary": "Higher Ground Labs featured Context, a tool that monitors the broader political internet to surface emerging narratives for Democratic campaigns and organizations before those narratives reach their own feeds.",
+          "why_it_matters": "Early narrative detection using AI gives campaigns an intelligence edge in rapid-response and message strategy, particularly in fast-moving information environments.",
+          "flags": [
+            "vendor_self_reported"
+          ],
+          "discovery": {
+            "method": "feed",
+            "source_ref": "higher-ground-labs",
+            "confidence": "high"
+          }
+        }
+      ]
+    },
     {
       "run_id": "2026-12-06",
       "date": "2026-12-06",
@@ -1184,22 +1239,6 @@
           }
         }
       ]
-    },
-    {
-      "run_id": "2026-10-27",
-      "date": "2026-10-27",
-      "generated_at": "2026-10-27T17:46:35Z",
-      "is_light_run": true,
-      "top_summary": "",
-      "item_count": 0,
-      "candidates_reviewed": 50,
-      "rejection_counts": {
-        "already_covered": 1,
-        "no_ai": 27,
-        "not_political": 17,
-        "wrong_actor": 5
-      },
-      "items": []
     }
   ]
 }
