@@ -1,6 +1,5 @@
 {
   "runs": {
-    "2026-11-16": [],
     "2026-11-17": [
       "How AI deepfakes are upending political advertising",
       "How American Political Campaigns Are Using AI—and What They're Spending on the Tools",
@@ -83,6 +82,11 @@
       "2026 Election Portfolio Impact Report - Higher Ground Labs",
       "AI in Politics 2026: Deepfakes, Super PACs, and Midterms",
       "Can AI join the political focus group? A study weighs the risks"
+    ],
+    "2026-12-08": [
+      "Agentic AI and Voter Data Platforms: 2026 Campaign Tech",
+      "Political Campaign Use of AI-Powered Voter Outreach Highlights Regulatory Gaps",
+      "The Startup Betting on an AI Advertising Tool For Politics"
     ]
   },
   "schema_version": 1

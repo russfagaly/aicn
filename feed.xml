@@ -5,7 +5,14 @@
     <link>https://russfagaly.github.io/aicn/</link>
     <atom:link href="https://russfagaly.github.io/aicn/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A tracker of AI use in political campaigns, elections, and advocacy.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 01:36:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:20:16 GMT</lastBuildDate>
+    <item>
+      <title>Write Your Email For The AI Summary</title>
+      <link>https://campaigntrend.com/write-your-email-for-the-ai-summary</link>
+      <guid isPermaLink="false">0af45dd551eb2e76</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Campaign Trend advises political emailers that AI inbox summarizers (like those in Gmail and Apple Mail) are increasingly intercepting campaign messages before supporters read them, and that writers should restructure subject lines and opening sentences to survive algorithmic condensation.</description>
+    </item>
     <item>
       <title>Meet Baraza: Campaign Operating Infrastructure for Every Race</title>
       <link>https://highergroundlabs.com/meet-baraza-campaign-operating-infrastructure-for-every-race</link>
@@ -208,13 +215,6 @@
       <guid isPermaLink="false">f19181fb752911fc</guid>
       <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
       <description>The Harvard Ash Center has published a field report documenting how campaigns and outside groups are deploying AI tools in the 2026 midterms, covering applications from voter contact to ad production.</description>
-    </item>
-    <item>
-      <title>Campaign texts, now powered by AI: How new tech is shaping voter outreach</title>
-      <link>https://cbsnews.com/news/ai-campaign-texts-midterms</link>
-      <guid isPermaLink="false">e5fca2e98e9e5426</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-      <description>CBS News reports that campaigns in the 2026 midterms are using AI-powered texting platforms to conduct voter outreach at scale, with some programs designed not just for listening but for persuasion.</description>
     </item>
   </channel>
 </rss>

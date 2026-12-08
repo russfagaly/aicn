@@ -2,6 +2,60 @@
   "schema_version": 1,
   "runs": [
     {
+      "run_id": "2026-10-28",
+      "date": "2026-10-28",
+      "generated_at": "2026-10-28T18:08:17Z",
+      "is_light_run": false,
+      "top_summary": "The most actionable story this run is a practitioner-facing piece from Campaign Trend explaining why AI chatbots disproportionately cite Ballotpedia and what campaigns can do to influence how their candidates appear in AI-generated answers \u2014 directly useful for digital directors. A broader overview from Katie Couric Media surveys how AI-generated political ads are proliferating in the 2026 midterms, noting their lower cost and reduced detectability. An NPR story on the Ohio data-center ballot fight touches on AI's role in local electoral politics, though only tangentially as campaign subject matter.",
+      "item_count": 2,
+      "candidates_reviewed": 43,
+      "rejection_counts": {
+        "no_ai": 23,
+        "not_political": 16,
+        "wrong_actor": 2
+      },
+      "items": [
+        {
+          "id": "e774bce863f2a8c8",
+          "title": "Why AI Chatbots Love Ballotpedia, and What Candidates Should Do About It",
+          "url": "https://campaigntrend.com/why-ai-chatbots-love-ballotpedia-and-what-candidates-should-do-about-it",
+          "source": "Campaign Trend",
+          "source_domain": "campaigntrend.com",
+          "published": "2026-10-28",
+          "first_seen_run": "2026-10-28",
+          "category": "analysis_oped",
+          "summary": "Ballotpedia's Leslie Graves explains why major AI chatbots frequently cite Ballotpedia as a primary source for candidate information, and outlines concrete steps campaigns can take to ensure their candidates' Ballotpedia profiles are accurate and optimized to influence AI-generated answers.",
+          "why_it_matters": "As AI chatbots become a voter information layer, campaigns that understand and manage their presence on AI-cited authoritative sources gain a practical edge in how candidates are described to voters at scale.",
+          "flags": [],
+          "discovery": {
+            "method": "feed",
+            "source_ref": "campaign-trend",
+            "confidence": "high"
+          }
+        },
+        {
+          "id": "0ad98fdd1204ebe8",
+          "title": "AI Is Reshaping Political Ads \u2014 and You Might Not Even Know It",
+          "url": "https://katiecouric.com/news/politics-and-policy/ai-political-ads-midterms",
+          "source": "Katie Couric Media",
+          "source_domain": "katiecouric.com",
+          "published": "2026-10-26",
+          "first_seen_run": "2026-10-28",
+          "category": "deployments_studies",
+          "summary": "A Katie Couric Media overview reports that AI-generated political ads are proliferating in the 2026 midterms, describing them as cheaper and harder for voters to detect than traditionally produced spots.",
+          "why_it_matters": "Documents the spread and cost dynamics of AI ad production in an active election cycle, giving practitioners a current baseline on how widely the technology has been adopted by campaigns.",
+          "flags": [
+            "speculative"
+          ],
+          "discovery": {
+            "method": "search",
+            "source_ref": "broad_web_search",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
       "run_id": "2026-10-27",
       "date": "2026-10-27",
       "generated_at": "2026-10-27T17:46:35Z",
