@@ -1,10 +1,5 @@
 {
   "runs": {
-    "2026-11-17": [
-      "How AI deepfakes are upending political advertising",
-      "How American Political Campaigns Are Using AI—and What They're Spending on the Tools",
-      "Inside Democrats' push to rein in AI-generated political ads"
-    ],
     "2026-11-18": [
       "2026 Election Portfolio Impact Report",
       "AI companies lost voters on narrative and execution, Alphabet's Porat says",
@@ -87,6 +82,12 @@
       "Agentic AI and Voter Data Platforms: 2026 Campaign Tech",
       "Political Campaign Use of AI-Powered Voter Outreach Highlights Regulatory Gaps",
       "The Startup Betting on an AI Advertising Tool For Politics"
+    ],
+    "2026-12-09": [
+      "Democrats risk getting frozen out on AI",
+      "Measuring Generative AI Content in Political Campaigns: Evidence of Rising Adoption and Non-Disclosure",
+      "Swayable + TargetSmart: Deeper Data Behind Every Test",
+      "The AI Super PAC Using AIPAC's Playbook to Fund Democrats"
     ]
   },
   "schema_version": 1
