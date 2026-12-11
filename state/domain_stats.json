@@ -184,6 +184,13 @@
     ],
     "last_seen": "2026-07-30"
   },
+  "einpresswire.com": {
+    "count": 1,
+    "example_urls": [
+      "https://einpresswire.com/article/961270735/new-verasight-study-finds-ai-generated-polls-cannot-match-traditional-surveys-in-2026-senate-elections"
+    ],
+    "last_seen": "2026-12-10"
+  },
   "eptrail.com": {
     "count": 1,
     "example_urls": [
@@ -355,6 +362,13 @@
       "https://nashvilleherald.com/news/279470946/us-report-flags-china-use-of-ai-personas-in-taiwan-local-elections"
     ],
     "last_seen": "2026-11-28"
+  },
+  "news.yale.edu": {
+    "count": 1,
+    "example_urls": [
+      "https://news.yale.edu/2026/12/04/can-ai-join-political-focus-group-yale-study-weighs-risks"
+    ],
+    "last_seen": "2026-12-10"
   },
   "news8000.com": {
     "count": 1,

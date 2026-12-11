@@ -3,6 +3,70 @@
   "keep_days": 30,
   "rejections": [
     {
+      "run_id": "2026-12-10",
+      "reason": "wrong_actor",
+      "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
+      "url": "https://npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-10",
+      "reason": "wrong_actor",
+      "title": "Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee",
+      "url": "https://wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee",
+      "source": "Wired (Politics)",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-10",
+      "reason": "wrong_actor",
+      "title": "How Nvidia has tried to influence congressional regulation",
+      "url": "https://npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-10",
+      "reason": "not_political",
+      "title": "Wizards put on shot-blocking clinic in 106-105 win over Pacers",
+      "url": "https://washingtonsun.com/sports/wizards-put-on-shot-blocking-clinic-in-win-over-pacers",
+      "source": "NOTUS",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-10",
+      "reason": "no_ai",
+      "title": "The new BAAJA law gets its first test — in the fight over Trump's D.C. golf course",
+      "url": "https://npr.org/2026/12/10/nx-s1-6069629/baaja-east-potomac-golf-course-doj",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-10",
+      "reason": "no_ai",
+      "title": "Sharp questions from lawmakers on early Iranian attack that killed 6 U.S. soldiers",
+      "url": "https://npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-10",
+      "reason": "no_ai",
+      "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+      "url": "https://npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-10",
+      "reason": "no_ai",
+      "title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
+      "url": "https://npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
       "run_id": "2026-12-09",
       "reason": "wrong_actor",
       "title": "The AI Super PAC Using AIPAC's Playbook to Fund Democrats",
@@ -2753,110 +2817,6 @@
       "url": "https://wtae.com/article/ai-political-ads-2026-midterms-fact-check/74380236",
       "source": "wtae.com",
       "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-10",
-      "reason": "wrong_actor",
-      "title": "Meet the 5 Democrats poised to shake up Washington's AI safety debate",
-      "url": "https://thehill.com/policy/technology/6205332-new-house-senate-members-focus-ai-safety",
-      "source": "The Hill",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-10",
-      "reason": "wrong_actor",
-      "title": "Exclusive / AI safety groups outline their plans for a new Washington",
-      "url": "https://semafor.com/article/11/09/2026/ai-safety-groups-outline-their-plans-for-a-new-washington",
-      "source": "Semafor",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-10",
-      "reason": "no_ai",
-      "title": "‘We Have to Take Over’: Far-Right Extremists Want to Seize Control of the GOP",
-      "url": "https://wired.com/story/we-have-to-take-over-far-right-extremists-want-to-seize-control-of-the-gop",
-      "source": "Wired (Politics)",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-10",
-      "reason": "no_ai",
-      "title": "Why did California's billionaire tax fail to surf the blue wave?",
-      "url": "https://npr.org/sections/planet-money/2026/11/10/g-s1-152755/why-did-californias-billionaire-tax-fail-to-surf-the-blue-wave",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-10",
-      "reason": "no_ai",
-      "title": "Trump's crypto profits raise alarms for transparency advocates",
-      "url": "https://npr.org/2026/11/10/nx-s1-5983730/trumps-crypto-profits-raise-alarms-for-transparency-advocates",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-10",
-      "reason": "no_ai",
-      "title": "The Democratic Party gained power across the country in the midterms. Now what?",
-      "url": "https://npr.org/2026/11/10/nx-s1-6035008/democratic-party-blue-wave-midterm-congress",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-10",
-      "reason": "no_ai",
-      "title": "Iran denies it was behind cyber fridge attacks targeting France",
-      "url": "https://npr.org/2026/11/09/g-s1-152724/france-iran-cyber-sabotage-fridge-attacks",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-10",
-      "reason": "no_ai",
-      "title": "How To Run A Campaign After Action Review",
-      "url": "https://campaigntrend.com/how-to-run-a-campaign-after-action-review",
-      "source": "Campaign Trend",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-10",
-      "reason": "no_ai",
-      "title": "House set to vote to impeach Hegseth. And, SCOTUS allows border wall work to proceed",
-      "url": "https://npr.org/2026/11/10/g-s1-152777/up-first-newsletter-pete-hegseth-impeachment-trump-iran-nvidia-border-wall-texas",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-10",
-      "reason": "no_ai",
-      "title": "House Republicans to elect a new leader as they look to rebuild from midterm defeat",
-      "url": "https://npr.org/2026/11/10/nx-s1-6030988/gop-leadership-election-steve-scalise-jim-jordan",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-10",
-      "reason": "no_ai",
-      "title": "Former Pentagon spokesman on articles of impeachment filed against Hegseth",
-      "url": "https://npr.org/2026/11/10/nx-s1-6035039/former-pentagon-spokesman-on-articles-of-impeachment-filed-against-hegseth",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-10",
-      "reason": "no_ai",
-      "title": "California voters defeat billionaire tax proposal that divided Democrats",
-      "url": "https://npr.org/2026/11/09/g-s1-151625/california-billionaire-tax-referendum",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-10",
-      "reason": "no_ai",
-      "title": "Appeals Court Blocks DOJ’s Demand for Journalists’ LinkedIn Data",
-      "url": "https://washingtonsun.com/legal/appeals-court-blocks-doj-demand-journalists-linkedin-data",
-      "source": "NOTUS",
-      "discovery": "feed"
     }
   ]
 }

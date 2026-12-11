@@ -5,7 +5,21 @@
     <link>https://russfagaly.github.io/aicn/</link>
     <atom:link href="https://russfagaly.github.io/aicn/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A tracker of AI use in political campaigns, elections, and advocacy.</description>
-    <lastBuildDate>Thu, 10 Dec 2026 02:40:33 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:35:24 GMT</lastBuildDate>
+    <item>
+      <title>New Verasight Study Finds AI-Generated Polls Cannot Match Traditional Surveys In 2026 Senate Elections</title>
+      <link>https://einpresswire.com/article/961270735/new-verasight-study-finds-ai-generated-polls-cannot-match-traditional-surveys-in-2026-senate-elections</link>
+      <guid isPermaLink="false">37bcd31d7c1d3ce8</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Polling and research firm Verasight released a study comparing AI-generated polls against traditional surveys across the 2026 U.S. Senate elections, concluding that AI-generated polls could not match the accuracy of conventional survey methods.</description>
+    </item>
+    <item>
+      <title>Can AI join the political focus group? A Yale study weighs the risks</title>
+      <link>https://news.yale.edu/2026/12/04/can-ai-join-political-focus-group-yale-study-weighs-risks</link>
+      <guid isPermaLink="false">781765b3d227438e</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A Yale study finds that AI-simulated focus groups are useful for political campaigns testing messages and slogans, but are unreliable for understanding voter motivations or making high-stakes strategic decisions, where human participants remain necessary.</description>
+    </item>
     <item>
       <title>Write Your Email For The AI Summary</title>
       <link>https://campaigntrend.com/write-your-email-for-the-ai-summary</link>
@@ -201,20 +215,6 @@
       <guid isPermaLink="false">52f9679c6a5dfd05</guid>
       <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
       <description>UK politicians are testing campaign messages on AI-generated focus groups sold by vendors such as Electric Twin, which offer synthetic voter panels at a fraction of the cost of traditional focus groups.</description>
-    </item>
-    <item>
-      <title>Synthetic public opinion polling: AI personas don't always change their minds like real voters do</title>
-      <link>https://phys.org/news/2026-10-synthetic-opinion-polling-ai-personas.html</link>
-      <guid isPermaLink="false">063b66db851c51c6</guid>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Research reported by Phys.org finds that AI personas used in synthetic public-opinion polling do not update their views the way real voters do when exposed to new information, raising questions about the technique's reliability for campaign research.</description>
-    </item>
-    <item>
-      <title>Field Report: How AI is Being Used in the 2026 Midterms</title>
-      <link>https://ash.harvard.edu/articles/field-report-how-ai-is-being-used-in-the-2026-midterms</link>
-      <guid isPermaLink="false">f19181fb752911fc</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-      <description>The Harvard Ash Center has published a field report documenting how campaigns and outside groups are deploying AI tools in the 2026 midterms, covering applications from voter contact to ad production.</description>
     </item>
   </channel>
 </rss>
