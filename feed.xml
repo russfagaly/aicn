@@ -5,7 +5,7 @@
     <link>https://russfagaly.github.io/aicn/</link>
     <atom:link href="https://russfagaly.github.io/aicn/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A tracker of AI use in political campaigns, elections, and advocacy.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 05:35:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:30:18 GMT</lastBuildDate>
     <item>
       <title>New Verasight Study Finds AI-Generated Polls Cannot Match Traditional Surveys In 2026 Senate Elections</title>
       <link>https://einpresswire.com/article/961270735/new-verasight-study-finds-ai-generated-polls-cannot-match-traditional-surveys-in-2026-senate-elections</link>
@@ -208,13 +208,6 @@
       <guid isPermaLink="false">e23a78334587a1f6</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
       <description>NPR reports that AI chatbots are being used as political advisers ahead of the 2026 midterms and that their answers can mislead voters on electoral information.</description>
-    </item>
-    <item>
-      <title>UK politicians turn to AI-generated focus groups to test messages</title>
-      <link>https://resultsense.com/news/2026-10-23-uk-politicians-ai-synthetic-focus-groups</link>
-      <guid isPermaLink="false">52f9679c6a5dfd05</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
-      <description>UK politicians are testing campaign messages on AI-generated focus groups sold by vendors such as Electric Twin, which offer synthetic voter panels at a fraction of the cost of traditional focus groups.</description>
     </item>
   </channel>
 </rss>
