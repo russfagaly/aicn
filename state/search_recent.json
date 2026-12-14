@@ -1,8 +1,5 @@
 {
   "runs": {
-    "2026-11-21": [
-      "Measuring Generative AI Content in Political Campaigns: Evidence of Rising Adoption and Non-Disclosure"
-    ],
     "2026-11-22": [
       "2026 Election Portfolio Impact Report",
       "2026 Election Portfolio Impact Report - Higher Ground Labs"
@@ -78,7 +75,8 @@
     ],
     "2026-12-12": [
       "AI campaign ads test new laws in Washington, Oregon"
-    ]
+    ],
+    "2026-12-13": []
   },
   "schema_version": 1
 }

@@ -1,7 +1,21 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T04:05:43Z",
+  "generated_at": "2026-12-14T03:31:36Z",
   "runs": [
+    {
+      "run_id": "2026-12-13",
+      "date": "2026-12-13",
+      "generated_at": "2026-12-14T03:31:36Z",
+      "is_light_run": true,
+      "top_summary": "",
+      "item_count": 0,
+      "candidates_reviewed": 6,
+      "rejection_counts": {
+        "no_ai": 5,
+        "not_political": 1
+      },
+      "items": []
+    },
     {
       "run_id": "2026-12-12",
       "date": "2026-12-12",
@@ -1088,57 +1102,6 @@
             "method": "watchlist",
             "source_ref": "entity:aaru",
             "confidence": "medium"
-          }
-        }
-      ]
-    },
-    {
-      "run_id": "2026-11-02",
-      "date": "2026-11-02",
-      "generated_at": "2026-11-02T21:34:15Z",
-      "is_light_run": false,
-      "top_summary": "A new AI chatbot called Voter Count has launched, giving users natural-language access to data on 217 million registered voters without requiring technical expertise or expensive contracts. NPR is also reporting that AI chatbots are being used as political advisers in the 2026 midterms but can mislead voters \u2014 a concrete finding about how AI is shaping the information environment around campaigns.",
-      "item_count": 2,
-      "candidates_reviewed": 17,
-      "rejection_counts": {
-        "no_ai": 13,
-        "not_political": 2
-      },
-      "items": [
-        {
-          "id": "64635a5c8913d558",
-          "title": "217 Million Voters, One Chat Box: New AI Tool Opens Up the Voter File",
-          "url": "https://ivn.us/217-million-voters-one-chat-box-new-ai-tool-opens-up-the-voter-file",
-          "source": "IVN",
-          "source_domain": "ivn.us",
-          "published": "2026-10-29",
-          "first_seen_run": "2026-11-02",
-          "category": "vendor_moves",
-          "summary": "A new AI chatbot called Voter Count allows anyone to query a database of 217 million registered voters using plain-English questions, making voter-file demographic and voting data accessible without expensive data contracts or technical skills.",
-          "why_it_matters": "Lowering the technical and financial barrier to voter-file analysis could significantly expand which campaigns and advocacy groups can run data-driven targeting programs.",
-          "flags": [],
-          "discovery": {
-            "method": "watchlist",
-            "source_ref": "entity:l2",
-            "confidence": "medium"
-          }
-        },
-        {
-          "id": "e23a78334587a1f6",
-          "title": "AI chatbots are becoming political advisers. Their answers can mislead voters",
-          "url": "https://npr.org/2026/11/02/nx-s1-6025407/chatbots-midterms-voting-advice",
-          "source": "NPR Politics",
-          "source_domain": "npr.org",
-          "published": "2026-11-02",
-          "first_seen_run": "2026-11-02",
-          "category": "deployments_studies",
-          "summary": "NPR reports that AI chatbots are being used as political advisers ahead of the 2026 midterms and that their answers can mislead voters on electoral information.",
-          "why_it_matters": "Documents a concrete, measurable reliability problem with AI chatbots as a voter-contact or information channel that campaigns and practitioners should account for.",
-          "flags": [],
-          "discovery": {
-            "method": "feed",
-            "source_ref": "npr",
-            "confidence": "high"
           }
         }
       ]
