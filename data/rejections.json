@@ -3,6 +3,110 @@
   "keep_days": 30,
   "rejections": [
     {
+      "run_id": "2026-12-15",
+      "reason": "wrong_actor",
+      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+      "url": "https://wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump",
+      "source": "Wired (Politics)",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-15",
+      "reason": "wrong_actor",
+      "title": "Scoop: House Dems hit with early pressure for AI crackdown",
+      "url": "https://axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze",
+      "source": "Axios",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-15",
+      "reason": "wrong_actor",
+      "title": "$600K AI-Freeze Ads Target Jeffries and 4 House Democrats",
+      "url": "https://fourweekmba.com/ai-600k-ai-freeze-ads-target-jeffries-and-4-house-democrats",
+      "source": "FourWeekMBA",
+      "discovery": "watchlist"
+    },
+    {
+      "run_id": "2026-12-15",
+      "reason": "not_political",
+      "title": "Wizards Clobbered by Celtics, 134-103",
+      "url": "https://washingtonsun.com/sports/wizards-celtics-score-12-14-2026",
+      "source": "NOTUS",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-15",
+      "reason": "no_ai",
+      "title": "‘The Donor Room Is Stale’: The PAC Trying to Remake Democratic Giving",
+      "url": "https://campaignsandelections.com/industry-news/the-donor-room-is-stale-the-pac-trying-to-remake-democratic-giving",
+      "source": "Campaigns & Elections",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-15",
+      "reason": "no_ai",
+      "title": "White House holds unusual hearing on charges against Federal Reserve Governor Lisa Cook",
+      "url": "https://npr.org/2026/12/14/nx-s1-6078137/white-house-holds-unusual-hearing-on-charges-against-federal-reserve-governor-lisa-cook",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-15",
+      "reason": "no_ai",
+      "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+      "url": "https://npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-15",
+      "reason": "no_ai",
+      "title": "Ten Commandments in classrooms: Why SCOTUS declined to take up challenges?",
+      "url": "https://npr.org/2026/12/15/nx-s1-6078269/ten-commandments-in-classrooms-why-scotus-declined-to-take-up-challenges",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-15",
+      "reason": "no_ai",
+      "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
+      "url": "https://npr.org/2026/12/15/nx-s1-6078500/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in-public-schools",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-15",
+      "reason": "no_ai",
+      "title": "Judge dismisses classified leak case against ex-FBI director James Comey",
+      "url": "https://npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-15",
+      "reason": "no_ai",
+      "title": "Judge dismisses case against ex-FBI director James Comey",
+      "url": "https://npr.org/2026/12/15/nx-s1-6078889/judge-dismisses-case-against-ex-fbi-director-james-comey",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-15",
+      "reason": "no_ai",
+      "title": "California's Supreme Court set to reject Gov. Newsom's death penalty commutations",
+      "url": "https://npr.org/2026/12/15/nx-s1-6078549/californias-supreme-court-set-to-reject-gov-newsoms-death-penalty-commutations",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-15",
+      "reason": "no_ai",
+      "title": "Analyst discusses importance of court's ruling on ex-FBI director's case",
+      "url": "https://npr.org/2026/12/15/nx-s1-6078878/analyst-discusses-importance-of-courts-ruling-on-ex-fbi-directors-case",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
       "run_id": "2026-12-13",
       "reason": "not_political",
       "title": "Sonny Styles May Already Be the Commanders’ Best Player",
@@ -2287,182 +2391,6 @@
       "reason": "no_ai",
       "title": "Affordability was a key issue for midterm voters. It helped make childcare one, too",
       "url": "https://npr.org/2026/11/13/nx-s1-6034941/affordability-childcare-midterms",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-15",
-      "reason": "no_ai",
-      "title": "Trump blasts judge for halting his Washington golf project and says he will appeal",
-      "url": "https://npr.org/2026/11/14/nx-s1-6041152/judge-trump-golf-course-blocks",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-15",
-      "reason": "no_ai",
-      "title": "Politics chat: Duffy calls for more funding, Democrats plans for accountability",
-      "url": "https://npr.org/2026/11/15/nx-s1-6040041/politics-chat-duffy-calls-for-more-funding-democrats-plans-for-accountability",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-15",
-      "reason": "no_ai",
-      "title": "New Mexico wanted free childcare for all. This is what's worked — and what hasn't",
-      "url": "https://npr.org/2026/11/15/nx-s1-6040194/new-mexico-free-universal-childcare-families",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-15",
-      "reason": "no_ai",
-      "title": "Midterm voters ended the long-running GOP dominance in state legislatures",
-      "url": "https://npr.org/2026/11/15/nx-s1-6039175/midterms-legislatures-states-democrats-gop",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-15",
-      "reason": "no_ai",
-      "title": "In calling for an end to the Iran War, Vance walks a fine line with Trump",
-      "url": "https://npr.org/2026/11/15/nx-s1-6040447/in-calling-for-an-end-to-the-iran-war-vance-walks-a-fine-line-with-trump",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-15",
-      "reason": "no_ai",
-      "title": "Grassroots Analytics Acquired Quiller; Both Teams on Hiring Spree Post-Election",
-      "url": "https://linkedin.com/in/peter-durkin",
-      "source": "LinkedIn",
-      "discovery": "watchlist"
-    },
-    {
-      "run_id": "2026-11-15",
-      "reason": "no_ai",
-      "title": "Florida city cancels St. Patrick's Day parade, citing new anti-DEI law",
-      "url": "https://npr.org/2026/11/14/nx-s1-6041093/st-patricks-day-parade-canceled-florida-dei",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-15",
-      "reason": "no_ai",
-      "title": "Flight Cancellations Continue as Trump Demands More Money and Blames Biden",
-      "url": "https://washingtonsun.com/whitehouse/flight-disruptions-ground-stop-issues-trump-duffy-faa",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-15",
-      "reason": "no_ai",
-      "title": "'We can't let them down' -- After midterm wins, Democrats turn to charting path ahead",
-      "url": "https://npr.org/2026/11/14/nx-s1-6037777/democrats-midterms-whats-next-conference",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-14",
-      "reason": "wrong_actor",
-      "title": "Concerns 'watershed' moment for AI electioneering could further erode trust",
-      "url": "https://abc.net.au/news/2026-11-13/political-ads-vic-election-ai-social-media-use/107378416",
-      "source": "ABC News Australia",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-14",
-      "reason": "no_ai",
-      "title": "With his challenge to Schumer, Van Hollen forces a debate over Democrats' mandate",
-      "url": "https://npr.org/2026/11/13/nx-s1-6040044/dem-senate-leader-fight",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-14",
-      "reason": "no_ai",
-      "title": "Week in Politics: Battle for Senate leader; young and independent midterm turnout",
-      "url": "https://npr.org/2026/11/14/nx-s1-6040156/week-in-politics-battle-for-senate-leader-young-and-independent-midterm-turnout",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-14",
-      "reason": "no_ai",
-      "title": "Trump faces bipartisan backlash over plan to sell public lands to states and tribes",
-      "url": "https://npr.org/2026/11/14/nx-s1-6039155/trump-faces-bipartisan-backlash-over-plan-to-sell-public-lands-to-states-and-tribes",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-14",
-      "reason": "no_ai",
-      "title": "TSUNAMI! Part Two: The Price of Being Sold Out",
-      "url": "https://ashleyshade.substack.com/p/tsunami-part-two-the-price-of-being",
-      "source": "Ashley Shade Substack",
-      "discovery": "watchlist"
-    },
-    {
-      "run_id": "2026-11-14",
-      "reason": "no_ai",
-      "title": "Officials Say Flight Disruption Impacts Will Be Resolved by Sunday",
-      "url": "https://washingtonsun.com/agencies/faa-flight-disruption-impacts-resolved-by-sunday-sean-duffy",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-14",
-      "reason": "no_ai",
-      "title": "Legal scholar Stephen Vladeck on Texas' new Democratic AG and federal litigation",
-      "url": "https://npr.org/2026/11/14/nx-s1-6039286/legal-scholar-stephen-vladeck-on-texas-new-democratic-ag-and-federal-litigation",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-14",
-      "reason": "no_ai",
-      "title": "Hegseth's failed impeachment was a warning to Democrats. Where will they go from here?",
-      "url": "https://npr.org/2026/11/14/nx-s1-6040299/hegseth-impeachment-democrats-house-test",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-14",
-      "reason": "no_ai",
-      "title": "GOP state officials push to revive Trump's mail voting restrictions for 2028 election",
-      "url": "https://npr.org/2026/11/13/nx-s1-6040409/trump-mail-in-voting",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-14",
-      "reason": "no_ai",
-      "title": "Democrat Jonathan Kreiss-Tomkins wins race for Alaska governor, replaces a Republican",
-      "url": "https://npr.org/2026/11/14/g-s1-151719/midterms-alaska-governor-kreiss-tomkins",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-14",
-      "reason": "no_ai",
-      "title": "DHS head Markwayne Mullin says there is not a threat to the U.S. amid FAA ground stop",
-      "url": "https://npr.org/2026/11/13/nx-s1-6040418/dhs-head-markwayne-mullin-says-there-is-not-a-threat-to-the-u-s-amid-faa-ground-stop",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-14",
-      "reason": "no_ai",
-      "title": "As Democrats win big, thirst traps of male candidates take social media by storm",
-      "url": "https://npr.org/2026/11/14/nx-s1-6040507/democrats-male-candidates-masculinity-trump",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-14",
-      "reason": "no_ai",
-      "title": "Alaska voters aren't ditching ranked choice voting, top-four primaries",
-      "url": "https://npr.org/2026/11/14/nx-s1-6034952/alaska-results-ranked-choice-voting-nonpartisan-primary",
       "source": "NPR Politics",
       "discovery": "feed"
     }

@@ -1,13 +1,5 @@
 {
   "runs": {
-    "2026-11-22": [
-      "2026 Election Portfolio Impact Report",
-      "2026 Election Portfolio Impact Report - Higher Ground Labs"
-    ],
-    "2026-11-23": [
-      "Aaru AI Review 2026: Pricing, Funding & Competitors",
-      "Exclusive: The New AI Litmus Test for 2028 Democrats"
-    ],
     "2026-11-24": [
       "Aaru AI Review 2026: Pricing, Funding & Competitors"
     ],
@@ -76,7 +68,12 @@
     "2026-12-12": [
       "AI campaign ads test new laws in Washington, Oregon"
     ],
-    "2026-12-13": []
+    "2026-12-13": [],
+    "2026-12-15": [
+      "$600K AI-Freeze Ads Target Jeffries and 4 House Democrats",
+      "Aaru AI Review 2026: The Prediction Startup, and Where It Fits",
+      "Scoop: House Dems hit with early pressure for AI crackdown"
+    ]
   },
   "schema_version": 1
 }

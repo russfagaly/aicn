@@ -5,7 +5,7 @@
     <link>https://russfagaly.github.io/aicn/</link>
     <atom:link href="https://russfagaly.github.io/aicn/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A tracker of AI use in political campaigns, elections, and advocacy.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 03:31:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 09:48:36 GMT</lastBuildDate>
     <item>
       <title>New Verasight Study Finds AI-Generated Polls Cannot Match Traditional Surveys In 2026 Senate Elections</title>
       <link>https://einpresswire.com/article/961270735/new-verasight-study-finds-ai-generated-polls-cannot-match-traditional-surveys-in-2026-senate-elections</link>
@@ -180,20 +180,6 @@
       <guid isPermaLink="false">de00ce07aad9aa53</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
       <description>The Hill reports that ChatGPT served election information sourced from Democracy Works to voters more than 16 million times during the 2026 election cycle, making OpenAI's chatbot a significant channel for electoral information delivery at scale.</description>
-    </item>
-    <item>
-      <title>Synthetic Voters Aren’t Voters: Where AI Belongs in Campaign Research and Where It Doesn’t</title>
-      <link>https://campaignsandelections.com/voices/synthetic-voters-arent-voters-where-ai-belongs-in-campaign-research-and-where-it-doesnt</link>
-      <guid isPermaLink="false">fd98b90347d21ee8</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A Campaigns &amp; Elections op-ed argues that AI synthetic respondents have a legitimate but limited role in campaign research — useful for rapid message testing and hypothesis generation, but fundamentally different from real voters and unsuitable as a direct polling substitute.</description>
-    </item>
-    <item>
-      <title>You Stopped Answering Pollsters. Campaigns Built AI Voters.</title>
-      <link>https://businessmodelanalyst.com/synthetic-polling-ai-voters-aaru-simile-midterms</link>
-      <guid isPermaLink="false">187397eb14d888e2</guid>
-      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
-      <description>Business Model Analyst reports that AI synthetic polling vendors Aaru and Simile have each reached billion-dollar valuations as campaigns in the 2026 midterms increasingly use their platforms to replace traditional polling, with Election Day results now serving as a real-world accuracy test for the technology.</description>
     </item>
   </channel>
 </rss>
