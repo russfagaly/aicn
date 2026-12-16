@@ -3,6 +3,70 @@
   "keep_days": 30,
   "rejections": [
     {
+      "run_id": "2026-12-16",
+      "reason": "wrong_actor",
+      "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
+      "url": "https://wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space",
+      "source": "Wired (Politics)",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-16",
+      "reason": "no_ai",
+      "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
+      "url": "https://npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-16",
+      "reason": "no_ai",
+      "title": "The Extreme Right Has a Plan to Take Over the GOP—and It Starts With This Guy",
+      "url": "https://wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy",
+      "source": "Wired (Politics)",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-16",
+      "reason": "no_ai",
+      "title": "Speaker Mike Johnson delivers farewell speech",
+      "url": "https://npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-16",
+      "reason": "no_ai",
+      "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+      "url": "https://npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-16",
+      "reason": "no_ai",
+      "title": "How Much Did a Vote Cost in 2026?",
+      "url": "https://campaignsandelections.com/industry-news/how-much-did-a-vote-cost-in-2026",
+      "source": "Campaigns & Elections",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-16",
+      "reason": "no_ai",
+      "title": "DOJ Sues Houston Over Its Order Limiting Cooperation With ICE",
+      "url": "https://washingtonsun.com/legal/doj-sues-houston-over-its-order-limiting-cooperation-with-ice",
+      "source": "NOTUS",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-16",
+      "reason": "no_ai",
+      "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+      "url": "https://npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
       "run_id": "2026-12-15",
       "reason": "wrong_actor",
       "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
@@ -2368,102 +2432,6 @@
       "title": "5 Notes Campaigners Should Send Before Thanksgiving",
       "url": "https://campaigntrend.com/5-notes-campaigners-should-send-before-thanksgiving",
       "source": "Campaign Trend",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-16",
-      "reason": "wrong_actor",
-      "title": "U.S. tightens controls on remote access to AI technology amid Nvidia fallout",
-      "url": "https://npr.org/2026/11/16/nx-s1-6042883/nvidia-jensen-huang-commerce-department",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-16",
-      "reason": "wrong_actor",
-      "title": "U.N. talks seek to rein in 'killer robots' as fears over AI weapons grow",
-      "url": "https://npr.org/2026/11/16/nx-s1-6042548/un-killer-robots-ai-weapons-drones",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-16",
-      "reason": "wrong_actor",
-      "title": "Trump heads to Asia to meet with Xi and Putin amid Nvidia fallout",
-      "url": "https://npr.org/2026/11/16/nx-s1-6041738/trump-xi-and-putin-china-nvidia",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-16",
-      "reason": "wrong_actor",
-      "title": "Regulating AI will being a top priority for congressional Democrats in the new year",
-      "url": "https://npr.org/2026/11/16/nx-s1-6037801/regulating-ai-will-being-a-top-priority-for-congressional-democrats-in-the-new-year",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-16",
-      "reason": "no_ai",
-      "title": "The NRA Is Stabilizing Its Finances After Years of Decline",
-      "url": "https://washingtonsun.com/influence/national-rifle-association-finances-membership-dues",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-16",
-      "reason": "no_ai",
-      "title": "Q&A: How Canvassing Powered Democratic Midterm Wins",
-      "url": "https://campaignsandelections.com/industry-news/qa-how-canvassing-powered-democratic-midterm-wins",
-      "source": "Campaigns & Elections",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-16",
-      "reason": "no_ai",
-      "title": "Nearly two million people are behind bars in the US. How did we get here?",
-      "url": "https://npr.org/2026/11/16/nx-s1-6042432/nearly-two-million-people-are-behind-bars-in-the-us-how-did-we-get-here",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-16",
-      "reason": "no_ai",
-      "title": "Lindsay Clancy to face a new trial in spring of 2027 over children's killing",
-      "url": "https://npr.org/2026/11/16/nx-s1-5983473/clancy-trial-retrial-murder-charges",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-16",
-      "reason": "no_ai",
-      "title": "FAA ground stop still affecting thousands of flights. And, Trump meets Xi, Putin in Asia",
-      "url": "https://npr.org/2026/11/16/g-s1-153841/up-first-newsletter-faa-ground-stop-democratic-leaders-congress-trump-asia-trip",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-16",
-      "reason": "no_ai",
-      "title": "Democratic strategists think Montana House race could hold the secret to future wins",
-      "url": "https://npr.org/2026/11/16/nx-s1-6032798/democratic-strategists-think-montana-house-race-could-hold-the-secret-to-future-wins",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-16",
-      "reason": "no_ai",
-      "title": "Chris Van Hollen says he can beat Chuck Schumer. Here's his case",
-      "url": "https://npr.org/2026/11/16/nx-s1-6041687/chris-van-hollen-chuck-schumer-senate-leader",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-16",
-      "reason": "no_ai",
-      "title": "Affordability was a key issue for midterm voters. It helped make childcare one, too",
-      "url": "https://npr.org/2026/11/13/nx-s1-6034941/affordability-childcare-midterms",
-      "source": "NPR Politics",
       "discovery": "feed"
     }
   ]

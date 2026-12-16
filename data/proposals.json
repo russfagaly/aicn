@@ -1330,6 +1330,31 @@
       ],
       "first_proposed": "2026-12-15",
       "status": "pending"
+    },
+    {
+      "id": "prop-source-globenewswire-com",
+      "kind": "source",
+      "value": "globenewswire.com",
+      "feed_url": null,
+      "rationale": "Produced 2 published item(s) across runs; not in feed list or site-scoped targets.",
+      "example_urls": [
+        "https://globenewswire.com/news-release/2026/10/13/3379868/0/en/fullpac-launches-gotv-ai-the-campaign-strategy-platform-built-on-the-record-of-american-elections.html",
+        "https://globenewswire.com/news-release/2026/12/15/3421378/0/en/resonate-wins-three-golds-in-the-2026-campaigntech-awards-for-proven-results-with-resonate-digital-twins.html"
+      ],
+      "first_proposed": "2026-12-16",
+      "status": "pending"
+    },
+    {
+      "id": "prop-entity-resonate-digital-twins",
+      "kind": "watchlist_entity",
+      "value": "Resonate Digital Twins",
+      "feed_url": null,
+      "rationale": "An AI-driven synthetic voter modeling product from Resonate that won multiple CampaignTech Awards — niche enough in the campaign AI space to warrant tracking.",
+      "example_urls": [
+        "https://globenewswire.com/news-release/2026/12/15/3421378/0/en/resonate-wins-three-golds-in-the-2026-campaigntech-awards-for-proven-results-with-resonate-digital-twins.html"
+      ],
+      "first_proposed": "2026-12-16",
+      "status": "pending"
     }
   ]
 }

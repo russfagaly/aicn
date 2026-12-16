@@ -2,6 +2,22 @@
   "schema_version": 1,
   "runs": [
     {
+      "run_id": "2026-11-04",
+      "date": "2026-11-04",
+      "generated_at": "2026-11-04T19:35:08Z",
+      "is_light_run": true,
+      "top_summary": "",
+      "item_count": 0,
+      "candidates_reviewed": 55,
+      "rejection_counts": {
+        "no_ai": 47,
+        "not_political": 2,
+        "not_practical": 3,
+        "wrong_actor": 3
+      },
+      "items": []
+    },
+    {
       "run_id": "2026-11-03",
       "date": "2026-11-03",
       "generated_at": "2026-11-03T19:19:08Z",

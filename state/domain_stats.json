@@ -250,11 +250,12 @@
     "last_seen": "2026-06-25"
   },
   "globenewswire.com": {
-    "count": 1,
+    "count": 2,
     "example_urls": [
-      "https://globenewswire.com/news-release/2026/10/13/3379868/0/en/fullpac-launches-gotv-ai-the-campaign-strategy-platform-built-on-the-record-of-american-elections.html"
+      "https://globenewswire.com/news-release/2026/10/13/3379868/0/en/fullpac-launches-gotv-ai-the-campaign-strategy-platform-built-on-the-record-of-american-elections.html",
+      "https://globenewswire.com/news-release/2026/12/15/3421378/0/en/resonate-wins-three-golds-in-the-2026-campaigntech-awards-for-proven-results-with-resonate-digital-twins.html"
     ],
-    "last_seen": "2026-10-13"
+    "last_seen": "2026-12-16"
   },
   "governing.com": {
     "count": 1,

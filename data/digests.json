@@ -1,7 +1,42 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T05:45:50Z",
+  "generated_at": "2026-12-16T20:56:19Z",
   "runs": [
+    {
+      "run_id": "2026-12-16",
+      "date": "2026-12-16",
+      "generated_at": "2026-12-16T20:56:19Z",
+      "is_light_run": false,
+      "top_summary": "Resonate won three gold awards at the 2026 CampaignTech Awards for its Digital Twins product, a signal that AI-driven voter simulation tools are gaining recognition in the campaign technology space. The rest of this batch is dominated by general political and policy news with no AI campaign component.",
+      "item_count": 1,
+      "candidates_reviewed": 9,
+      "rejection_counts": {
+        "no_ai": 7,
+        "wrong_actor": 1
+      },
+      "items": [
+        {
+          "id": "b30efbf5ffa524a1",
+          "title": "Resonate Wins Three Golds in the 2026 CampaignTech Awards for Proven Results with Resonate Digital Twins",
+          "url": "https://globenewswire.com/news-release/2026/12/15/3421378/0/en/resonate-wins-three-golds-in-the-2026-campaigntech-awards-for-proven-results-with-resonate-digital-twins.html",
+          "source": "Globe Newswire",
+          "source_domain": "globenewswire.com",
+          "published": "2026-12-15",
+          "first_seen_run": "2026-12-16",
+          "category": "vendor_moves",
+          "summary": "Resonate won three gold awards at the 2026 CampaignTech Awards for its Digital Twins product, which creates AI-driven synthetic voter models used in campaign targeting and research.",
+          "why_it_matters": "Industry recognition for AI-based digital twin technology signals growing practitioner acceptance of synthetic voter modeling as a legitimate campaign tool.",
+          "flags": [
+            "vendor_self_reported"
+          ],
+          "discovery": {
+            "method": "search",
+            "source_ref": "broad_web_search",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
     {
       "run_id": "2026-12-15",
       "date": "2026-12-15",
@@ -1087,22 +1122,6 @@
           }
         }
       ]
-    },
-    {
-      "run_id": "2026-11-04",
-      "date": "2026-11-04",
-      "generated_at": "2026-11-04T19:35:08Z",
-      "is_light_run": true,
-      "top_summary": "",
-      "item_count": 0,
-      "candidates_reviewed": 55,
-      "rejection_counts": {
-        "no_ai": 47,
-        "not_political": 2,
-        "not_practical": 3,
-        "wrong_actor": 3
-      },
-      "items": []
     }
   ]
 }

@@ -1,8 +1,5 @@
 {
   "runs": {
-    "2026-11-24": [
-      "Aaru AI Review 2026: Pricing, Funding & Competitors"
-    ],
     "2026-11-25": [
       "Deepfakes, ragebait and political slop: Social media in the Victorian election",
       "Inside Democrats' push to rein in AI-generated political ads",
@@ -71,6 +68,11 @@
     "2026-12-13": [],
     "2026-12-15": [
       "Deepfake political ad creator says he's just getting started"
+    ],
+    "2026-12-16": [
+      "Resonate Wins Three Golds in the 2026 CampaignTech Awards for Proven Results with Resonate Digital Twins",
+      "Scoop: House Dems hit with early pressure for AI crackdown",
+      "Swayable + TargetSmart: Deeper Data Behind Every Test"
     ]
   },
   "schema_version": 1
