@@ -1305,6 +1305,31 @@
       ],
       "first_proposed": "2026-11-29",
       "status": "pending"
+    },
+    {
+      "id": "prop-source-spectrumlocalnews-com",
+      "kind": "source",
+      "value": "spectrumlocalnews.com",
+      "feed_url": null,
+      "rationale": "Produced 2 published item(s) across runs; not in feed list or site-scoped targets.",
+      "example_urls": [
+        "https://spectrumlocalnews.com/nys/central-ny/politics/2026/08/11/democrats-blakeman-ai-depictions-",
+        "https://spectrumlocalnews.com/ca/california/politics/2026/12/10/deepfake-political-ad-creator-says-he-s-just-getting-started"
+      ],
+      "first_proposed": "2026-12-15",
+      "status": "pending"
+    },
+    {
+      "id": "prop-entity-joel-goldin",
+      "kind": "watchlist_entity",
+      "value": "Joel Goldin",
+      "feed_url": null,
+      "rationale": "Named deepfake political ad creator publicly describing his AI-driven production workflow; an emerging figure in synthetic political media worth tracking.",
+      "example_urls": [
+        "https://spectrumnews1.com/ca/la/politics/2026/12/10/deepfake-political-ad-creator-says-he-s-just-getting-started"
+      ],
+      "first_proposed": "2026-12-15",
+      "status": "pending"
     }
   ]
 }

@@ -1,21 +1,60 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T09:48:36Z",
+  "generated_at": "2026-12-16T05:45:50Z",
   "runs": [
     {
       "run_id": "2026-12-15",
       "date": "2026-12-15",
-      "generated_at": "2026-12-15T09:48:36Z",
-      "is_light_run": true,
-      "top_summary": "",
-      "item_count": 0,
-      "candidates_reviewed": 13,
+      "generated_at": "2026-12-16T05:45:50Z",
+      "is_light_run": false,
+      "top_summary": "The most notable item this run is a practitioner-level look at Revere, a new AI-powered operational security platform from Higher Ground Labs aimed at campaigns, nonprofits, and journalists. Also of interest: deepfake political ad maker Joel Goldin describes how he uses AI to produce viral campaign content solo, claiming to replicate the output of a 12-person team from his laptop.",
+      "item_count": 2,
+      "candidates_reviewed": 24,
       "rejection_counts": {
-        "no_ai": 9,
+        "no_ai": 18,
         "not_political": 1,
         "wrong_actor": 3
       },
-      "items": []
+      "items": [
+        {
+          "id": "5a637a8c160d6577",
+          "title": "Meet Revere: Operational Security Built for Civil Society",
+          "url": "https://highergroundlabs.com/meet-revere-operational-security-built-for-civil-society",
+          "source": "Higher Ground Labs (blog)",
+          "source_domain": "highergroundlabs.com",
+          "published": "2026-12-14",
+          "first_seen_run": "2026-12-15",
+          "category": "vendor_moves",
+          "summary": "Higher Ground Labs introduced Revere, an AI-powered operational security platform designed for nonprofits, campaigns, and journalists, built by veteran civil society technologists.",
+          "why_it_matters": "Dedicated AI-driven opsec tooling for campaign and advocacy organizations is an underserved niche; Revere's launch signals growing vendor attention to protecting campaign infrastructure, not just targeting voters.",
+          "flags": [
+            "vendor_self_reported"
+          ],
+          "discovery": {
+            "method": "feed",
+            "source_ref": "higher-ground-labs",
+            "confidence": "high"
+          }
+        },
+        {
+          "id": "306be40422a6c517",
+          "title": "Deepfake political ad creator says he's just getting started",
+          "url": "https://spectrumlocalnews.com/ca/california/politics/2026/12/10/deepfake-political-ad-creator-says-he-s-just-getting-started",
+          "source": "Spectrum News 1",
+          "source_domain": "spectrumlocalnews.com",
+          "published": "2026-12-10",
+          "first_seen_run": "2026-12-15",
+          "category": "deepfakes",
+          "summary": "Joel Goldin, a deepfake political ad creator, says he uses AI tools to produce viral political videos solo \u2014 doing the work he claims would otherwise require a 12-person team \u2014 and plans to expand his operation.",
+          "why_it_matters": "A named practitioner openly describing a one-person AI-powered political ad production pipeline illustrates how dramatically the barrier to synthetic political content creation has dropped.",
+          "flags": [],
+          "discovery": {
+            "method": "search",
+            "source_ref": "broad_web_search",
+            "confidence": "medium"
+          }
+        }
+      ]
     },
     {
       "run_id": "2026-12-13",

@@ -484,11 +484,12 @@
     "last_seen": "2026-10-14"
   },
   "spectrumlocalnews.com": {
-    "count": 1,
+    "count": 2,
     "example_urls": [
-      "https://spectrumlocalnews.com/nys/central-ny/politics/2026/08/11/democrats-blakeman-ai-depictions-"
+      "https://spectrumlocalnews.com/nys/central-ny/politics/2026/08/11/democrats-blakeman-ai-depictions-",
+      "https://spectrumlocalnews.com/ca/california/politics/2026/12/10/deepfake-political-ad-creator-says-he-s-just-getting-started"
     ],
-    "last_seen": "2026-08-13"
+    "last_seen": "2026-12-15"
   },
   "spglobal.com": {
     "count": 1,
