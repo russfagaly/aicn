@@ -1,12 +1,5 @@
 {
   "runs": {
-    "2026-11-25": [
-      "Deepfakes, ragebait and political slop: Social media in the Victorian election",
-      "Inside Democrats' push to rein in AI-generated political ads",
-      "Measuring Generative AI Content in Political Campaigns: Evidence of Rising Adoption and Non-Disclosure",
-      "Optimism on AI guardrails next Congress",
-      "Sara Jacobs, Don Beyer unveil AI framework"
-    ],
     "2026-11-26": [
       "How James Talarico's team 'wrote for the internet.'"
     ],
@@ -73,6 +66,10 @@
       "Resonate Wins Three Golds in the 2026 CampaignTech Awards for Proven Results with Resonate Digital Twins",
       "Scoop: House Dems hit with early pressure for AI crackdown",
       "Swayable + TargetSmart: Deeper Data Behind Every Test"
+    ],
+    "2026-12-17": [
+      "AI campaign ads test new laws in Washington, Oregon",
+      "Striking Findings From 2026"
     ]
   },
   "schema_version": 1

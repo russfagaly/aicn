@@ -5,7 +5,7 @@
     <link>https://russfagaly.github.io/aicn/</link>
     <atom:link href="https://russfagaly.github.io/aicn/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A tracker of AI use in political campaigns, elections, and advocacy.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 20:56:19 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 17:49:12 GMT</lastBuildDate>
     <item>
       <title>Resonate Wins Three Golds in the 2026 CampaignTech Awards for Proven Results with Resonate Digital Twins</title>
       <link>https://globenewswire.com/news-release/2026/12/15/3421378/0/en/resonate-wins-three-golds-in-the-2026-campaigntech-awards-for-proven-results-with-resonate-digital-twins.html</link>
@@ -180,27 +180,6 @@
       <guid isPermaLink="false">71f3d83378acc283</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
       <description>A post-midterms memo from the Alliance for a Better Future, a conservative AI policy group, warns Republicans that they need a major strategic recalibration on AI before the next presidential election.</description>
-    </item>
-    <item>
-      <title>Exclusive / Election 'war rooms' enter the AI age</title>
-      <link>https://semafor.com/article/11/02/2026/election-war-rooms-enter-the-ai-age</link>
-      <guid isPermaLink="false">ccd31203a27deba4</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Semafor reports that both OpenAI and Anthropic set up dedicated 'war rooms' during the 2026 midterm elections to ensure their platforms provided accurate electoral information, marking a formal operational commitment by the two leading AI labs to election integrity on their products.</description>
-    </item>
-    <item>
-      <title>Exclusive / Democrats run more anti-tech ads amid AI boom</title>
-      <link>https://semafor.com/article/11/03/2026/democrats-run-more-anti-tech-ads-amid-ai-boom</link>
-      <guid isPermaLink="false">f6d1eacfb8390daa</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-      <description>An analysis cited by Semafor found that liberal candidates in more than 130 federal and gubernatorial races this cycle ran anti-tech or anti-data-center ads, making opposition to AI infrastructure a measurable campaign message strategy in the 2026 midterms.</description>
-    </item>
-    <item>
-      <title>ChatGPT provided Democracy Works info to voters more than 16 million times this cycle</title>
-      <link>https://thehill.com/policy/technology/6194056-openai-chatgpt-democracy-works-election-info</link>
-      <guid isPermaLink="false">de00ce07aad9aa53</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The Hill reports that ChatGPT served election information sourced from Democracy Works to voters more than 16 million times during the 2026 election cycle, making OpenAI's chatbot a significant channel for electoral information delivery at scale.</description>
     </item>
   </channel>
 </rss>
