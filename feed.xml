@@ -5,7 +5,7 @@
     <link>https://russfagaly.github.io/aicn/</link>
     <atom:link href="https://russfagaly.github.io/aicn/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A tracker of AI use in political campaigns, elections, and advocacy.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 17:49:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 17:33:24 GMT</lastBuildDate>
     <item>
       <title>Resonate Wins Three Golds in the 2026 CampaignTech Awards for Proven Results with Resonate Digital Twins</title>
       <link>https://globenewswire.com/news-release/2026/12/15/3421378/0/en/resonate-wins-three-golds-in-the-2026-campaigntech-awards-for-proven-results-with-resonate-digital-twins.html</link>
@@ -159,27 +159,6 @@
       <guid isPermaLink="false">319df1ddd646f822</guid>
       <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
       <description>WBUR's On Point reports that AI-generated political ads flooded television and social media during the 2026 midterm cycle, with roughly half depicting real candidates' likenesses and most carrying no AI disclosure.</description>
-    </item>
-    <item>
-      <title>Political Campaigns Are Using Generative AI for Conversations with Voters</title>
-      <link>https://brennancenter.org/our-work/analysis-opinion/political-campaigns-are-using-generative-ai-conversations-voters</link>
-      <guid isPermaLink="false">f5321d437babd9d8</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The Brennan Center for Justice documents that political campaigns in the 2026 cycle deployed generative AI chatbots to hold direct conversations with voters, raising concerns that voters may receive false information or commitments the campaign does not actually endorse.</description>
-    </item>
-    <item>
-      <title>Chatbots Became The Voter Guide</title>
-      <link>https://campaigntrend.com/chatbots-became-the-voter-guide</link>
-      <guid isPermaLink="false">44fbcd29ff2d1ed5</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Campaign Trend reports that AI chatbots functioned as voter guides during the 2026 elections and that AI canvassers sent text messages directly to voters, while also noting a spam-trap vulnerability in Democrats' digital outreach.</description>
-    </item>
-    <item>
-      <title>Exclusive: Conservative group issues warning on AI</title>
-      <link>https://semafor.com/article/11/04/2026/conservative-group-issues-warning-on-ai</link>
-      <guid isPermaLink="false">71f3d83378acc283</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A post-midterms memo from the Alliance for a Better Future, a conservative AI policy group, warns Republicans that they need a major strategic recalibration on AI before the next presidential election.</description>
     </item>
   </channel>
 </rss>

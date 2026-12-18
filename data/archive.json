@@ -2,6 +2,77 @@
   "schema_version": 1,
   "runs": [
     {
+      "run_id": "2026-11-06",
+      "date": "2026-11-06",
+      "generated_at": "2026-11-06T19:06:54Z",
+      "is_light_run": false,
+      "top_summary": "Post-midterm coverage dominates this batch, with the most actionable items focusing on AI as a campaign tool: a Brennan Center analysis documents how campaigns used generative AI chatbots for direct voter conversations and flags the misinformation risks, while a Campaign Trend roundup confirms AI canvassers texted voters at scale during the 2026 cycle. A conservative AI policy group's post-election memo warns Republicans need a major strategic recalibration on AI heading into the next presidential race.",
+      "item_count": 3,
+      "candidates_reviewed": 21,
+      "rejection_counts": {
+        "already_covered": 1,
+        "no_ai": 12,
+        "not_political": 1,
+        "wrong_actor": 4
+      },
+      "items": [
+        {
+          "id": "f5321d437babd9d8",
+          "title": "Political Campaigns Are Using Generative AI for Conversations with Voters",
+          "url": "https://brennancenter.org/our-work/analysis-opinion/political-campaigns-are-using-generative-ai-conversations-voters",
+          "source": "Brennan Center for Justice",
+          "source_domain": "brennancenter.org",
+          "published": "2026-11-05",
+          "first_seen_run": "2026-11-06",
+          "category": "deployments_studies",
+          "summary": "The Brennan Center for Justice documents that political campaigns in the 2026 cycle deployed generative AI chatbots to hold direct conversations with voters, raising concerns that voters may receive false information or commitments the campaign does not actually endorse.",
+          "why_it_matters": "Provides a credible, named-source analysis of how campaigns are operationalizing conversational AI at scale, with concrete risks practitioners and observers need to account for.",
+          "flags": [],
+          "discovery": {
+            "method": "search",
+            "source_ref": "broad_web_search",
+            "confidence": "medium"
+          }
+        },
+        {
+          "id": "44fbcd29ff2d1ed5",
+          "title": "Chatbots Became The Voter Guide",
+          "url": "https://campaigntrend.com/chatbots-became-the-voter-guide",
+          "source": "Campaign Trend",
+          "source_domain": "campaigntrend.com",
+          "published": "2026-11-06",
+          "first_seen_run": "2026-11-06",
+          "category": "deployments_studies",
+          "summary": "Campaign Trend reports that AI chatbots functioned as voter guides during the 2026 elections and that AI canvassers sent text messages directly to voters, while also noting a spam-trap vulnerability in Democrats' digital outreach.",
+          "why_it_matters": "Confirms real-cycle deployment of AI-powered voter contact via text at scale, adding operational detail on how the technology performed on Election Day.",
+          "flags": [],
+          "discovery": {
+            "method": "feed",
+            "source_ref": "campaign-trend",
+            "confidence": "high"
+          }
+        },
+        {
+          "id": "71f3d83378acc283",
+          "title": "Exclusive: Conservative group issues warning on AI",
+          "url": "https://semafor.com/article/11/04/2026/conservative-group-issues-warning-on-ai",
+          "source": "Semafor",
+          "source_domain": "semafor.com",
+          "published": "2026-11-04",
+          "first_seen_run": "2026-11-06",
+          "category": "analysis_oped",
+          "summary": "A post-midterms memo from the Alliance for a Better Future, a conservative AI policy group, warns Republicans that they need a major strategic recalibration on AI before the next presidential election.",
+          "why_it_matters": "A named conservative political organization issuing a formal post-election AI strategy memo signals that AI capability gaps between parties are becoming a recognized electoral liability.",
+          "flags": [],
+          "discovery": {
+            "method": "search",
+            "source_ref": "site:semafor",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
+    {
       "run_id": "2026-11-05",
       "date": "2026-11-05",
       "generated_at": "2026-11-05T19:45:05Z",

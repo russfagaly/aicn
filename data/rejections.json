@@ -3,6 +3,134 @@
   "keep_days": 30,
   "rejections": [
     {
+      "run_id": "2026-12-18",
+      "reason": "wrong_actor",
+      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+      "url": "https://wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say",
+      "source": "Wired (Politics)",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-18",
+      "reason": "wrong_actor",
+      "title": "Tech: Mistrust of Hill AI leaders gets louder",
+      "url": "https://punchbowl.news/article/tech/mistrust-hill-ai-leaders-grows",
+      "source": "Punchbowl News",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-18",
+      "reason": "wrong_actor",
+      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
+      "url": "https://wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own",
+      "source": "Wired (Politics)",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-18",
+      "reason": "not_practical",
+      "title": "The GOP Flunked Social Media",
+      "url": "https://campaigntrend.com/the-gop-flunked-social-media",
+      "source": "Campaign Trend",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-18",
+      "reason": "no_ai",
+      "title": "Why One Democratic Firm Is Getting Out of the Digital Fundraising Game",
+      "url": "https://campaignsandelections.com/industry-news/why-one-democratic-firm-is-getting-out-of-the-digital-fundraising-game",
+      "source": "Campaigns & Elections",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-18",
+      "reason": "no_ai",
+      "title": "The organization Charlie Kirk founded looks to a post-Trump future",
+      "url": "https://npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-18",
+      "reason": "no_ai",
+      "title": "Sen. Cortez Masto says Commerce Secretary Lutnick failed to enforce U.S. export laws",
+      "url": "https://npr.org/2026/12/17/nx-s1-6080219/sen-cortez-masto-says-commerce-secretary-lutnick-failed-to-enforce-u-s-export-laws",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-18",
+      "reason": "no_ai",
+      "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
+      "url": "https://npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-18",
+      "reason": "no_ai",
+      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+      "url": "https://npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-18",
+      "reason": "no_ai",
+      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
+      "url": "https://npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-18",
+      "reason": "no_ai",
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "url": "https://npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-18",
+      "reason": "no_ai",
+      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+      "url": "https://npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-18",
+      "reason": "no_ai",
+      "title": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+      "url": "https://npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-18",
+      "reason": "no_ai",
+      "title": "Citing sovereign immunity, Venezuela's Maduro urges U.S. judge to end his criminal case",
+      "url": "https://npr.org/2026/12/17/nx-s1-6081715/citing-sovereign-immunity-venezuelas-maduro-urges-u-s-judge-to-end-his-criminal-case",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-18",
+      "reason": "no_ai",
+      "title": "Ahead of Luigi Mangione's sentencing, Brian Thompson's family voices sorrow and loss",
+      "url": "https://npr.org/2026/12/18/nx-s1-6078622/mangione-sentencing-shooting-death-health-care-ceo",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-18",
+      "reason": "no_ai",
+      "title": "After Years of Trying, Congress Passes a Farm Bill",
+      "url": "https://washingtonsun.com/congress/congress-passes-farm-bill",
+      "source": "NOTUS",
+      "discovery": "feed"
+    },
+    {
       "run_id": "2026-12-17",
       "reason": "wrong_actor",
       "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
@@ -2296,126 +2424,6 @@
       "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
       "url": "https://npr.org/2026/11/19/nx-s1-6047338/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
       "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-18",
-      "reason": "wrong_actor",
-      "title": "AI companies lost voters on narrative and execution, Alphabet's Porat says",
-      "url": "https://semafor.com/article/11/17/2026/ai-companies-lost-voters-on-narrative-and-execution-alphabets-porat-says",
-      "source": "Semafor",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-18",
-      "reason": "no_ai",
-      "title": "Veteran reporter asks SCOTUS to hear case on protecting confidential sources",
-      "url": "https://npr.org/2026/11/18/nx-s1-6037730/veteran-reporter-asks-scotus-to-hear-case-on-protecting-confidential-sources",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-18",
-      "reason": "no_ai",
-      "title": "Trump lands in China with key meetings with Xi and Putin on the agenda",
-      "url": "https://npr.org/2026/11/18/nx-s1-6045518/trump-china-xi-putin",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-18",
-      "reason": "no_ai",
-      "title": "She retired early to care for family. New work rules for food aid disrupted that",
-      "url": "https://npr.org/2026/11/18/nx-s1-5954231/snap-work-rules-retirees",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-18",
-      "reason": "no_ai",
-      "title": "Project Gryffindor: Meta's plan to get more school kids using Instagram",
-      "url": "https://npr.org/2026/11/18/nx-s1-6037808/meta-instagram-schools-teens-safety",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-18",
-      "reason": "no_ai",
-      "title": "Mullin Faces House Democrats Ready to Flex Their Power",
-      "url": "https://washingtonsun.com/immigration/markwayne-mullin-hearing-house-democrats-oversight-plans",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-18",
-      "reason": "no_ai",
-      "title": "Mary Peltola flips Alaska's Senate seat. And, Nvidia won't reinstate Jensen Huang",
-      "url": "https://npr.org/2026/11/18/g-s1-154145/up-first-newsletter-mary-peltola-alaska-trump-asia-nvidia-tech-issues-ai",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-18",
-      "reason": "no_ai",
-      "title": "Mary Peltola flips Alaska's Senate seat into Democrats' column",
-      "url": "https://npr.org/2026/11/17/g-s1-151567/alaska-senate-results-peltola-sullivan",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-18",
-      "reason": "no_ai",
-      "title": "How the East Potomac golf course became a D.C. landmark — and what could happen to it",
-      "url": "https://npr.org/2026/11/18/nx-s1-6042889/east-potomac-golf-history-future",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-18",
-      "reason": "no_ai",
-      "title": "How the 2026 Midterms Became a $12 Billion Cycle",
-      "url": "https://campaignsandelections.com/industry-news/how-the-2026-midterms-became-a-12-billion-cycle",
-      "source": "Campaigns & Elections",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-18",
-      "reason": "no_ai",
-      "title": "House Democrats Are Officially Coming for Trump’s Orbit",
-      "url": "https://wired.com/story/house-democrats-are-officially-coming-for-trumps-orbit",
-      "source": "Wired (Politics)",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-18",
-      "reason": "no_ai",
-      "title": "House Democrat warns 13 Trump allies to save their records for upcoming investigations",
-      "url": "https://npr.org/2026/11/18/g-s1-154147/robert-garcia-house-democrats-investigations-trump-administration",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-18",
-      "reason": "no_ai",
-      "title": "Democrats formally nominate Hakeem Jeffries for speaker of the House",
-      "url": "https://npr.org/2026/11/18/nx-s1-6043183/hakeem-jeffries-house-democrats-leadership-votes",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-18",
-      "reason": "no_ai",
-      "title": "As overdose deaths fall, White House makes misleading claims about who deserves credit",
-      "url": "https://npr.org/2026/11/18/nx-s1-6044209/drug-deaths-overdose-drop-trump-biden-fentanyl",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-18",
-      "reason": "no_ai",
-      "title": "Announcing Higher Ground Labs’ Investment in CivStart",
-      "url": "https://highergroundlabs.com/announcing-higher-ground-labs-investment-in-civstart",
-      "source": "Higher Ground Labs (blog)",
       "discovery": "feed"
     }
   ]
