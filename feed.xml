@@ -5,7 +5,21 @@
     <link>https://russfagaly.github.io/aicn/</link>
     <atom:link href="https://russfagaly.github.io/aicn/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A tracker of AI use in political campaigns, elections, and advocacy.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 17:33:24 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:45:47 GMT</lastBuildDate>
+    <item>
+      <title>Did AI-generated attack ads backfire on candidates using them in the 2026 midterms?</title>
+      <link>https://fire.org/news/did-ai-generated-attack-ads-backfire-candidates-using-them-2026-midterms</link>
+      <guid isPermaLink="false">c4c1389365ecc25e</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>FIRE's analysis of the 2026 midterm elections examines whether candidates who ran AI-generated attack ads suffered electoral backlash, finding that voters showed resistance to deceptive AI content — with the piece noting state lawmakers are responding by moving to regulate AI use in campaign ads.</description>
+    </item>
+    <item>
+      <title>2026 CampaignTech Award Winners</title>
+      <link>https://campaignsandelections.com/awards/campaigntech-awards/2026-campaigntech-award-winners</link>
+      <guid isPermaLink="false">71ed22cbefeb48ba</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Campaigns &amp; Elections published the full list of 2026 CampaignTech Award winners across 33 categories recognizing exceptional political campaign technology, digital strategy, and tactics.</description>
+    </item>
     <item>
       <title>Resonate Wins Three Golds in the 2026 CampaignTech Awards for Proven Results with Resonate Digital Twins</title>
       <link>https://globenewswire.com/news-release/2026/12/15/3421378/0/en/resonate-wins-three-golds-in-the-2026-campaigntech-awards-for-proven-results-with-resonate-digital-twins.html</link>
@@ -152,13 +166,6 @@
       <guid isPermaLink="false">d3d5c72e8cce3f42</guid>
       <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
       <description>A campaign creative professional writing in Campaigns &amp; Elections argues that AI did not speed up their workflow but instead raised the quality of their creative output, describing a labor-intensive new process built around AI tools.</description>
-    </item>
-    <item>
-      <title>How AI deepfakes are upending political advertising</title>
-      <link>https://wbur.org/onpoint/2026/11/06/deepfakes-political-advertising-midterms</link>
-      <guid isPermaLink="false">319df1ddd646f822</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
-      <description>WBUR's On Point reports that AI-generated political ads flooded television and social media during the 2026 midterm cycle, with roughly half depicting real candidates' likenesses and most carrying no AI disclosure.</description>
     </item>
   </channel>
 </rss>
