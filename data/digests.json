@@ -1,7 +1,20 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T16:45:47Z",
+  "generated_at": "2026-12-20T17:02:52Z",
   "runs": [
+    {
+      "run_id": "2026-12-20",
+      "date": "2026-12-20",
+      "generated_at": "2026-12-20T17:02:52Z",
+      "is_light_run": true,
+      "top_summary": "",
+      "item_count": 0,
+      "candidates_reviewed": 8,
+      "rejection_counts": {
+        "no_ai": 8
+      },
+      "items": []
+    },
     {
       "run_id": "2026-12-19",
       "date": "2026-12-19",
@@ -1011,20 +1024,6 @@
         "no_ai": 14,
         "not_practical": 1,
         "wrong_actor": 3
-      },
-      "items": []
-    },
-    {
-      "run_id": "2026-11-08",
-      "date": "2026-11-08",
-      "generated_at": "2026-11-08T17:49:53Z",
-      "is_light_run": true,
-      "top_summary": "",
-      "item_count": 0,
-      "candidates_reviewed": 18,
-      "rejection_counts": {
-        "no_ai": 16,
-        "wrong_actor": 2
       },
       "items": []
     }
