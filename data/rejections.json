@@ -3,6 +3,102 @@
   "keep_days": 30,
   "rejections": [
     {
+      "run_id": "2026-12-21",
+      "reason": "wrong_actor",
+      "title": "With a Quorum Restored, the FEC Faces a Busy 2027",
+      "url": "https://campaignsandelections.com/industry-news/with-a-quorum-restored-the-fec-faces-a-busy-2027",
+      "source": "Campaigns & Elections",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-21",
+      "reason": "not_political",
+      "title": "D.C.’s Most Read Library Books of 2026",
+      "url": "https://washingtonsun.com/metro/dc/dc-most-read-library-books-2026",
+      "source": "NOTUS",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-21",
+      "reason": "no_ai",
+      "title": "Turning Point USA event reveals division over the GOP's future",
+      "url": "https://npr.org/2026/12/21/nx-s1-6087146/vice-president-jd-vance-faces-jeers-at-turning-point-usa-event",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-21",
+      "reason": "no_ai",
+      "title": "Trump faces pushback from his own party on major issues",
+      "url": "https://npr.org/2026/12/21/nx-s1-6087142/as-congressional-term-ended-trump-faced-pushback-from-his-own-party-on-major-issues",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-21",
+      "reason": "no_ai",
+      "title": "The lawsuits are starting. When could we see more Epstein files?",
+      "url": "https://npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-21",
+      "reason": "no_ai",
+      "title": "Rich People Can’t Buy Elections Like They Used To",
+      "url": "https://wired.com/story/expired-tired-wired-elon-musk-political-donations",
+      "source": "Wired (Politics)",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-21",
+      "reason": "no_ai",
+      "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
+      "url": "https://npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-21",
+      "reason": "no_ai",
+      "title": "GOP strategist on how Trump might adjust as Democrats take control of Congress",
+      "url": "https://npr.org/2026/12/21/nx-s1-6085238/gop-strategist-on-how-trump-might-adjust-as-democrats-take-control-of-congress",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-21",
+      "reason": "no_ai",
+      "title": "A surge of productivity in the Senate, as unified Republican control of Washington ends",
+      "url": "https://npr.org/2026/12/20/nx-s1-6081483/a-surge-of-productivity-in-the-senate-as-unified-republican-control-of-washington-ends",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-21",
+      "reason": "no_ai",
+      "title": "A new generation of conservatives face an uncertain future after Trump",
+      "url": "https://npr.org/2026/12/21/nx-s1-6082859/a-new-generation-of-conservatives-face-an-uncertain-future-after-trump",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-21",
+      "reason": "no_ai",
+      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+      "url": "https://wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance",
+      "source": "Wired (Politics)",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-21",
+      "reason": "no_ai",
+      "title": "'Monumental' midterm leaves lessons, questions heading into presidential election",
+      "url": "https://npr.org/2026/12/21/nx-s1-6053024/election-results-lessons-democrats-republicans",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
       "run_id": "2026-12-20",
       "reason": "no_ai",
       "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
@@ -2263,54 +2359,6 @@
       "reason": "no_ai",
       "title": "Christian nationalist conference hosts Nick Fuentes, vows to keep pushing MAGA agenda",
       "url": "https://npr.org/2026/11/22/nx-s1-6040018/christian-nationalist-conference-hosts-nick-fuentes-vows-to-keep-pushing-maga-agenda",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-21",
-      "reason": "no_ai",
-      "title": "Week in Politics: Trump returns from Asia; hails trip as one of best in history",
-      "url": "https://npr.org/2026/11/21/nx-s1-6047376/week-in-politics-trump-returns-from-asia-hails-trip-as-one-of-best-in-history",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-21",
-      "reason": "no_ai",
-      "title": "Trump Says He’ll Work With Democrats to Cap Credit Card Interest Rates",
-      "url": "https://washingtonsun.com/administration/trump-democrats-cap-credit-card-interest-rate",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-21",
-      "reason": "no_ai",
-      "title": "The latest from Trump's press conference",
-      "url": "https://npr.org/2026/11/20/nx-s1-6047636/trump-presser",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-21",
-      "reason": "no_ai",
-      "title": "The New Yorker's Jason Zengerle on Hakeem Jeffries' rise to first Black House speaker",
-      "url": "https://npr.org/2026/11/21/nx-s1-6047580/the-new-yorkers-jason-zengerle-on-hakeem-jeffries-rise-to-first-black-house-speaker",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-21",
-      "reason": "no_ai",
-      "title": "How a GOP redistricting 'dummymander' in North Carolina backfired by 2 seats",
-      "url": "https://npr.org/2026/11/21/nx-s1-6044778/how-a-gop-redistricting-dummymander-in-north-carolina-backfired-by-2-seats",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-21",
-      "reason": "no_ai",
-      "title": "An effort to circumvent the Electoral College may be within reach. But hurdles remain",
-      "url": "https://npr.org/2026/11/21/nx-s1-6044237/electoral-college-national-popular-vote-interstate-compact",
       "source": "NPR Politics",
       "discovery": "feed"
     }
