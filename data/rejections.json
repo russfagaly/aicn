@@ -3,6 +3,134 @@
   "keep_days": 30,
   "rejections": [
     {
+      "run_id": "2026-12-22",
+      "reason": "wrong_actor",
+      "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
+      "url": "https://npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-22",
+      "reason": "wrong_actor",
+      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "url": "https://npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-22",
+      "reason": "not_practical",
+      "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+      "url": "https://npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-22",
+      "reason": "no_ai",
+      "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+      "url": "https://npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-22",
+      "reason": "no_ai",
+      "title": "Two political journalists on what the next year could hold for President Trump",
+      "url": "https://npr.org/2026/12/21/nx-s1-6085248/two-political-journalists-on-what-the-next-year-could-hold-for-president-trump",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-22",
+      "reason": "no_ai",
+      "title": "The legacy of the outgoing Congress? Little legislation and waning power, experts say",
+      "url": "https://npr.org/2026/12/22/nx-s1-6069817/119th-congress-legacy",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-22",
+      "reason": "no_ai",
+      "title": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
+      "url": "https://wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration",
+      "source": "Wired (Politics)",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-22",
+      "reason": "no_ai",
+      "title": "Republican Campaigns Are Raising the Same Money From Far Fewer Donors",
+      "url": "https://campaigntrend.com/republican-campaigns-are-raising-the-same-money-from-far-fewer-donors",
+      "source": "Campaign Trend",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-22",
+      "reason": "no_ai",
+      "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
+      "url": "https://wired.com/story/expired-tired-wired-far-right-2027",
+      "source": "Wired (Politics)",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-22",
+      "reason": "no_ai",
+      "title": "Jury convicts shooter in Buffalo market killing of hate crimes, murder",
+      "url": "https://npr.org/2026/12/22/nx-s1-6088126/jury-convicts-shooter-in-buffalo-market-killing-of-hate-crimes-murder",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-22",
+      "reason": "no_ai",
+      "title": "How to Belatedly Distance Yourself From Trump's Failures While (Maybe) Running for President",
+      "url": "https://washingtonsun.com/perspectives/how-to-belatedly-distance-yourself-from-trumps-failures-while-maybe-running-for-president",
+      "source": "NOTUS",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-22",
+      "reason": "no_ai",
+      "title": "How To Actually Appreciate Donors, According To Science",
+      "url": "https://campaigntrend.com/how-to-actually-appreciate-donors-according-to-science",
+      "source": "Campaign Trend",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-22",
+      "reason": "no_ai",
+      "title": "How Political Campaigns Can Avoid the Spam Folder—with Google’s Help",
+      "url": "https://campaignsandelections.com/voices/how-political-campaigns-can-avoid-the-spam-folder-with-googles-help",
+      "source": "Campaigns & Elections",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-22",
+      "reason": "no_ai",
+      "title": "2028's presidential swing states could be larger after Democrats won big this year",
+      "url": "https://npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-22",
+      "reason": "no_ai",
+      "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+      "url": "https://npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-22",
+      "reason": "no_ai",
+      "title": "119th Congress comes to a close. And, Trump aims to expand federal childcare program",
+      "url": "https://npr.org/2026/12/22/g-s1-160794/up-first-newsletter-119th-congress-trump-gadi-eisenkot-subsidies-stay-at-home-parents",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
       "run_id": "2026-12-21",
       "reason": "wrong_actor",
       "title": "With a Quorum Restored, the FEC Faces a Busy 2027",
@@ -2303,62 +2431,6 @@
       "reason": "no_ai",
       "title": "After midterm losses, Republicans debate what's next for the party",
       "url": "https://npr.org/2026/11/23/nx-s1-6044259/after-midterm-losses-republicans-debate-whats-next-for-the-party",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-22",
-      "reason": "not_political",
-      "title": "Medicare looks a bit different in 2027, so don't miss open enrollment",
-      "url": "https://npr.org/2026/11/22/nx-s1-6036735/medicare-open-enrollment-2027",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-22",
-      "reason": "not_political",
-      "title": "Delta Computer Issue Prompts Flight Delays to and From Atlanta Airport",
-      "url": "https://washingtonsun.com/national/delta-delays-atlanta-airport-computer-issue",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-22",
-      "reason": "no_ai",
-      "title": "Trump orders federal contractors to check with White House before responding to Congress",
-      "url": "https://npr.org/2026/11/21/g-s1-154966/trump-contractors-congress",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-22",
-      "reason": "no_ai",
-      "title": "Tangled up in blue : What kind of mandate did voters hand Democrats in the midterms ? [ column ]",
-      "url": "https://lancasteronline.com/opinion/columnists/tangled-up-in-blue-what-kind-of-mandate-did-voters-hand-democrats-in-the-midterms/article_f9c700bf-66c2-4772-b8d4-b581fc7bc33c.html",
-      "source": "lancasteronline.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-22",
-      "reason": "no_ai",
-      "title": "Stateline : National outages , emergency alerts become fodder for doomsday conspiracy theories",
-      "url": "https://magnoliareporter.com/news_and_business/regional_news/article_57b1e6f0-973a-47b4-9572-2e108479bbab.html",
-      "source": "magnoliareporter.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-22",
-      "reason": "no_ai",
-      "title": "Politics chat: Lawmakers step up with only weeks to Democrats' control of Congress",
-      "url": "https://npr.org/2026/11/22/nx-s1-6045787/politics-chat-lawmakers-step-up-with-only-weeks-to-democrats-control-of-congress",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-22",
-      "reason": "no_ai",
-      "title": "Christian nationalist conference hosts Nick Fuentes, vows to keep pushing MAGA agenda",
-      "url": "https://npr.org/2026/11/22/nx-s1-6040018/christian-nationalist-conference-hosts-nick-fuentes-vows-to-keep-pushing-maga-agenda",
       "source": "NPR Politics",
       "discovery": "feed"
     }
