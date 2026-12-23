@@ -5,7 +5,21 @@
     <link>https://russfagaly.github.io/aicn/</link>
     <atom:link href="https://russfagaly.github.io/aicn/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A tracker of AI use in political campaigns, elections, and advocacy.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 18:58:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:51:55 GMT</lastBuildDate>
+    <item>
+      <title>3 Lessons from the 2026 Election and What They Mean for 2027</title>
+      <link>https://higherground.institute/lessons-from-the-2026-election-cycle</link>
+      <guid isPermaLink="false">f91ebf53088d8627</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Higher Ground Institute published a post-election analysis drawing on 150 Election Tech Survey responses, 40 post-election interviews, a year of AI Open Mics, and 30-plus portfolio company impact stories to identify three major lessons from the 2026 cycle and their implications for 2027 campaign technology investment.</description>
+    </item>
+    <item>
+      <title>Big Tech Is the New Boogeyman of the 2026 Midterms, and Both Parties Are Cashing In</title>
+      <link>https://thepoliticalgroup.com/news/big-tech-is-the-new-boogeyman-of-the-2026-midterms-and-both-parties-are-cashing-</link>
+      <guid isPermaLink="false">52b8ccec4a626e07</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The Political Group reports that AI political ad spending reached $137 million in the 2026 midterms — up from roughly $50,000 in 2024 — with both parties using Big Tech backlash as a campaign theme and most AI-generated ads running without disclosure.</description>
+    </item>
     <item>
       <title>Did AI-generated attack ads backfire on candidates using them in the 2026 midterms?</title>
       <link>https://fire.org/news/did-ai-generated-attack-ads-backfire-candidates-using-them-2026-midterms</link>
@@ -145,20 +159,6 @@
       <guid isPermaLink="false">3ab97ff55361d73e</guid>
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
       <description>Campaign Trend's post-midterm analysis notes that podcasts disproportionately favored winning candidates and that AI chatbots were found citing fake or unofficial campaign websites when voters sought candidate information.</description>
-    </item>
-    <item>
-      <title>AI-generated political ads spiked in 2026, but campaigns still prioritized other means of messaging</title>
-      <link>https://kcra.com/article/ai-political-ads-2026-midterms-fact-check/74380236</link>
-      <guid isPermaLink="false">c22cb30f38e8b575</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A fact-check piece finds that AI-generated political ads increased significantly during the 2026 midterm cycle, but that campaigns continued to prioritize conventional messaging methods over AI-generated content as their primary channel.</description>
-    </item>
-    <item>
-      <title>2026 Election Portfolio Impact</title>
-      <link>https://highergroundlabs.com/2026-election-portfolio-impact</link>
-      <guid isPermaLink="false">4ec7173e70f8a411</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Higher Ground Labs released its 2026 Election Portfolio Impact Report, documenting how 30 portfolio companies provided progressive campaigns with digital and data tools that the firm credits with supporting a historically diverse midterm slate.</description>
     </item>
   </channel>
 </rss>

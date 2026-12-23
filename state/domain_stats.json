@@ -285,6 +285,13 @@
     ],
     "last_seen": "2026-08-16"
   },
+  "higherground.institute": {
+    "count": 1,
+    "example_urls": [
+      "https://higherground.institute/lessons-from-the-2026-election-cycle"
+    ],
+    "last_seen": "2026-12-23"
+  },
   "hklaw.com": {
     "count": 1,
     "example_urls": [
@@ -542,12 +549,13 @@
     "last_seen": "2026-08-01"
   },
   "thepoliticalgroup.com": {
-    "count": 2,
+    "count": 3,
     "example_urls": [
       "https://thepoliticalgroup.com/news/how-ai-voter-targeting-is-reshaping-campaign-strategy-in-2026-2",
-      "https://thepoliticalgroup.com/"
+      "https://thepoliticalgroup.com/",
+      "https://thepoliticalgroup.com/news/big-tech-is-the-new-boogeyman-of-the-2026-midterms-and-both-parties-are-cashing-"
     ],
-    "last_seen": "2026-10-20"
+    "last_seen": "2026-12-23"
   },
   "transparencycoalition.ai": {
     "count": 1,

@@ -1355,6 +1355,18 @@
       ],
       "first_proposed": "2026-12-16",
       "status": "pending"
+    },
+    {
+      "id": "prop-entity-higher-ground-institute",
+      "kind": "watchlist_entity",
+      "value": "Higher Ground Institute",
+      "feed_url": null,
+      "rationale": "A progressive campaign-tech accelerator publishing practitioner-facing AI and election-tech research; niche enough to warrant tracking as a recurring source of field intelligence.",
+      "example_urls": [
+        "https://higherground.institute/lessons-from-the-2026-election-cycle/#new_tab"
+      ],
+      "first_proposed": "2026-12-23",
+      "status": "pending"
     }
   ]
 }

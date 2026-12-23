@@ -1,7 +1,64 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T18:58:16Z",
+  "generated_at": "2026-12-23T18:51:55Z",
   "runs": [
+    {
+      "run_id": "2026-12-23",
+      "date": "2026-12-23",
+      "generated_at": "2026-12-23T18:51:55Z",
+      "is_light_run": false,
+      "top_summary": "Higher Ground Labs' post-election analysis of the 2026 cycle offers concrete practitioner takeaways from 150 election-tech survey responses and 40 interviews, signaling where campaign AI investment is heading in 2027. A separate report from The Political Group documents AI political ad spending reaching $137 million in the 2026 midterms \u2014 up from $50,000 in 2024 \u2014 with most placements carrying no disclosure. Together these items give campaign practitioners a clearer picture of AI adoption scale and strategic lessons from the cycle just ended.",
+      "item_count": 2,
+      "candidates_reviewed": 15,
+      "rejection_counts": {
+        "duplicate": 1,
+        "no_ai": 11,
+        "wrong_actor": 1
+      },
+      "items": [
+        {
+          "id": "f91ebf53088d8627",
+          "title": "3 Lessons from the 2026 Election and What They Mean for 2027",
+          "url": "https://higherground.institute/lessons-from-the-2026-election-cycle",
+          "source": "Higher Ground Labs (blog)",
+          "source_domain": "higherground.institute",
+          "published": "2026-12-23",
+          "first_seen_run": "2026-12-23",
+          "category": "analysis_oped",
+          "summary": "Higher Ground Institute published a post-election analysis drawing on 150 Election Tech Survey responses, 40 post-election interviews, a year of AI Open Mics, and 30-plus portfolio company impact stories to identify three major lessons from the 2026 cycle and their implications for 2027 campaign technology investment.",
+          "why_it_matters": "Aggregated practitioner feedback at this scale is rare; the findings can directly inform how campaigns and vendors prioritize AI and tech spending heading into the next cycle.",
+          "flags": [
+            "vendor_self_reported"
+          ],
+          "discovery": {
+            "method": "feed",
+            "source_ref": "higher-ground-labs",
+            "confidence": "high"
+          }
+        },
+        {
+          "id": "52b8ccec4a626e07",
+          "title": "Big Tech Is the New Boogeyman of the 2026 Midterms, and Both Parties Are Cashing In",
+          "url": "https://thepoliticalgroup.com/news/big-tech-is-the-new-boogeyman-of-the-2026-midterms-and-both-parties-are-cashing-",
+          "source": "The Political Group",
+          "source_domain": "thepoliticalgroup.com",
+          "published": "2026-12-19",
+          "first_seen_run": "2026-12-23",
+          "category": "deployments_studies",
+          "summary": "The Political Group reports that AI political ad spending reached $137 million in the 2026 midterms \u2014 up from roughly $50,000 in 2024 \u2014 with both parties using Big Tech backlash as a campaign theme and most AI-generated ads running without disclosure.",
+          "why_it_matters": "The scale of the spending increase and the prevalence of undisclosed AI-generated ads signals a structural shift in how campaigns are deploying synthetic media at the top of the funnel.",
+          "flags": [
+            "vendor_self_reported",
+            "contested"
+          ],
+          "discovery": {
+            "method": "watchlist",
+            "source_ref": "entity:the-political-group",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
     {
       "run_id": "2026-12-22",
       "date": "2026-12-22",
@@ -951,62 +1008,6 @@
         "wrong_actor": 2
       },
       "items": []
-    },
-    {
-      "run_id": "2026-11-11",
-      "date": "2026-11-11",
-      "generated_at": "2026-11-11T19:27:21Z",
-      "is_light_run": false,
-      "top_summary": "The main on-topic development this run is a fact-check finding that AI-generated political ads spiked during the 2026 midterms but campaigns still relied primarily on traditional messaging channels. Higher Ground Labs also released its 2026 portfolio impact report detailing how 30 progressive campaign tech companies equipped candidates across the cycle. The AEI piece on campaigning for AI model influence is noted as a potentially relevant analysis piece but lacks sufficient concrete detail from available metadata to confirm on-topic status.",
-      "item_count": 2,
-      "candidates_reviewed": 30,
-      "rejection_counts": {
-        "duplicate": 1,
-        "no_ai": 22,
-        "not_political": 1,
-        "not_practical": 1,
-        "wrong_actor": 3
-      },
-      "items": [
-        {
-          "id": "c22cb30f38e8b575",
-          "title": "AI-generated political ads spiked in 2026, but campaigns still prioritized other means of messaging",
-          "url": "https://kcra.com/article/ai-political-ads-2026-midterms-fact-check/74380236",
-          "source": "KCRA",
-          "source_domain": "kcra.com",
-          "published": "2026-11-09",
-          "first_seen_run": "2026-11-11",
-          "category": "deployments_studies",
-          "summary": "A fact-check piece finds that AI-generated political ads increased significantly during the 2026 midterm cycle, but that campaigns continued to prioritize conventional messaging methods over AI-generated content as their primary channel.",
-          "why_it_matters": "Provides a concrete, cycle-level measurement of how widely campaigns actually adopted AI-generated advertising versus how much it was discussed, giving practitioners a reality-check baseline.",
-          "flags": [],
-          "discovery": {
-            "method": "search",
-            "source_ref": "broad_web_search",
-            "confidence": "medium"
-          }
-        },
-        {
-          "id": "4ec7173e70f8a411",
-          "title": "2026 Election Portfolio Impact",
-          "url": "https://highergroundlabs.com/2026-election-portfolio-impact",
-          "source": "Higher Ground Labs (blog)",
-          "source_domain": "highergroundlabs.com",
-          "published": "2026-11-10",
-          "first_seen_run": "2026-11-11",
-          "category": "deployments_studies",
-          "summary": "Higher Ground Labs released its 2026 Election Portfolio Impact Report, documenting how 30 portfolio companies provided progressive campaigns with digital and data tools that the firm credits with supporting a historically diverse midterm slate.",
-          "why_it_matters": "Offers a post-cycle inventory of which progressive campaign tech vendors were deployed at scale in 2026, useful for practitioners assessing the progressive vendor landscape heading into 2028.",
-          "flags": [
-            "vendor_self_reported"
-          ],
-          "discovery": {
-            "method": "feed",
-            "source_ref": "higher-ground-labs",
-            "confidence": "high"
-          }
-        }
-      ]
     }
   ]
 }
