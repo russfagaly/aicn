@@ -3,6 +3,62 @@
   "keep_days": 30,
   "rejections": [
     {
+      "run_id": "2026-12-24",
+      "reason": "not_political",
+      "title": "The Technobenedictine Way",
+      "url": "https://longnow.org/ideas/digital-monasticism-benedict-john-last",
+      "source": "longnow.org",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-24",
+      "reason": "not_political",
+      "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+      "url": "https://npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-24",
+      "reason": "no_ai",
+      "title": "U.S. and China agree to extend their trade truce for 6 months",
+      "url": "https://npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-24",
+      "reason": "no_ai",
+      "title": "Rep . Ro Khanna pitches modern  New Deal  as he eyes presidential run",
+      "url": "https://twincities.com/2026/12/24/ro-khanna-new-deal",
+      "source": "reporterherald.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-24",
+      "reason": "no_ai",
+      "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
+      "url": "https://npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-24",
+      "reason": "no_ai",
+      "title": "Judge Throws Out the Lawsuit Challenging Trump’s Planned Presidential Library in Miami",
+      "url": "https://washingtonsun.com/whitehouse/judge-throws-out-lawsuit-challenging-trump-presidential-library-miami",
+      "source": "NOTUS",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-24",
+      "reason": "no_ai",
+      "title": "After Democrats won big in the midterms, there could be more swing states in 2028",
+      "url": "https://npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
       "run_id": "2026-12-23",
       "reason": "wrong_actor",
       "title": "Exclusive: Open-source AI backers are organizing for a Washington fight",
@@ -2352,118 +2408,6 @@
       "title": "A Journey Through the Absurd Hell of Trump’s Third-Country Deportations",
       "url": "https://wired.com/story/journey-through-the-pathetic-absurd-hell-of-trumps-third-country-deportations",
       "source": "Wired (Politics)",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-24",
-      "reason": "wrong_actor",
-      "title": "Why Donald Trump believed he needed to get Jensen Huang back on top at AI behemoth Nvidia",
-      "url": "https://aol.com/articles/why-donald-trump-believed-needed-230423000.html",
-      "source": "aol.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-24",
-      "reason": "wrong_actor",
-      "title": "When Citizens Answer, Researchers Make a Promise",
-      "url": "https://campaignsandelections.com/voices/when-citizens-answer-researchers-make-a-promise",
-      "source": "Campaigns & Elections",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-24",
-      "reason": "wrong_actor",
-      "title": "Trump takes credit for Jensen Huang returns to Nvidia, says its good for the economy",
-      "url": "https://npr.org/2026/11/24/nx-s1-6051045/trump-takes-credit-for-jensen-huang-returns-to-nvidia-says-its-good-for-the-economy",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-24",
-      "reason": "wrong_actor",
-      "title": "Fury in Congress over Huang reinstatement as lawmakers move forward with hearings",
-      "url": "https://wyff4.com/article/congress-huang-reinstatement-lawmakers-hearings/74514264",
-      "source": "wyff4.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-24",
-      "reason": "wrong_actor",
-      "title": "Democrat Conflicting AI Camps",
-      "url": "https://foreignpolicy.com/2026/11/23/democratic-party-ai-race-china-regulation-nvidia-data-centers",
-      "source": "foreignpolicy.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-24",
-      "reason": "not_political",
-      "title": "Jensen Huang returns to Nvidia. And, Rep. Gomez resigns amid alleged sexual misconduct",
-      "url": "https://npr.org/2026/11/24/g-s1-155227/up-first-newsletter-nvidia-jensen-huang-trump-ukraine-russia-jimmy-gomez",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-24",
-      "reason": "not_political",
-      "title": "For workplace culture champions, Jensen Huang's return is 'unfathomable'",
-      "url": "https://npr.org/2026/11/24/nx-s1-6051583/nvidia-huang-dei-trump-women",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-24",
-      "reason": "no_ai",
-      "title": "Trump Admin Wants $100 Million to Expedite Southwest D.C. Redevelopment",
-      "url": "https://washingtonsun.com/metro/dc/trump-admin-100-million-southwest-federal-center",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-24",
-      "reason": "no_ai",
-      "title": "This Hollywood Star Took on Crypto. Now He’s Got a New Target",
-      "url": "https://wired.com/story/this-hollywood-star-took-on-crypto-now-hes-got-a-new-target",
-      "source": "Wired (Politics)",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-24",
-      "reason": "no_ai",
-      "title": "The U.S. government is investigating Iranian ties to as many as 50 hacked commercial vessels",
-      "url": "https://npr.org/2026/11/24/nx-s1-6052994/hack-commercial-vessels-iran",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-24",
-      "reason": "no_ai",
-      "title": "How Trump and His Goons Cashed In While Selling Out America",
-      "url": "https://thedailybeast.com/how-trump-and-his-goons-cashed-in-while-selling-out-america",
-      "source": "thedailybeast.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-24",
-      "reason": "no_ai",
-      "title": "Election Deniers Despair Because Even Donald Trump Isn’t Buying What They’re Selling",
-      "url": "https://wired.com/story/election-deniers-despair-because-even-donald-trump-isnt-buying-what-theyre-selling",
-      "source": "Wired (Politics)",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-24",
-      "reason": "no_ai",
-      "title": "Democrats probe whether Trump Jr.-aligned businesses benefit from government access",
-      "url": "https://npr.org/2026/11/24/nx-s1-6051028/jamie-raskin-donald-trump-jr-1789-capital-democrats-investigation",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-24",
-      "reason": "no_ai",
-      "title": "Advice For Getting A Job In Politics",
-      "url": "https://campaigntrend.com/advice-for-getting-a-job-in-politics",
-      "source": "Campaign Trend",
       "discovery": "feed"
     }
   ]
