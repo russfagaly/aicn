@@ -5,7 +5,28 @@
     <link>https://russfagaly.github.io/aicn/</link>
     <atom:link href="https://russfagaly.github.io/aicn/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A tracker of AI use in political campaigns, elections, and advocacy.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 18:30:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:31:39 GMT</lastBuildDate>
+    <item>
+      <title>Inside the Democrats' AI-powered election protection operation</title>
+      <link>https://washingtonpost.com/politics/2026/12/22/inside-democrats-ai-powered-election-protection-operation</link>
+      <guid isPermaLink="false">dc625b84fe7182d8</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>The Washington Post reports on how Democrats built and ran an AI-powered election protection operation during the 2026 cycle, detailing the program's internal workings and goals.</description>
+    </item>
+    <item>
+      <title>Most of the State Senate District 31 candidates are using AI in their campaigns. Here's how and why.</title>
+      <link>https://postandcourier.com/pee-dee/news/florence-sc-district-31-candidates-ai-campaigns/article_a1462057-bf78-4006-b1af-c5986825fc18.html</link>
+      <guid isPermaLink="false">2aa776b2b410c493</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Candidates running in South Carolina's State Senate District 31 race described using AI tools for tasks including grammar proofreading and generating campaign images, reflecting bipartisan adoption of AI at the state legislative level.</description>
+    </item>
+    <item>
+      <title>AI in Indian Elections: Deepfakes, Political Campaigns and Challenges</title>
+      <link>https://nextias.com/ca/current-affairs/24-12-2026/ai-in-election-campaigns-in-india</link>
+      <guid isPermaLink="false">f2c0b1096705e9a0</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <description>NextIAS published an overview of AI use in Indian election campaigns, covering personalized voter outreach, microtargeting techniques, and deepfake deployment, alongside an assessment of challenges to voter autonomy and electoral integrity.</description>
+    </item>
     <item>
       <title>3 Lessons from the 2026 Election and What They Mean for 2027</title>
       <link>https://higherground.institute/lessons-from-the-2026-election-cycle</link>
@@ -145,20 +166,6 @@
       <guid isPermaLink="false">1060373c59540428</guid>
       <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
       <description>A Democratic political organization announced a new effort focused on how to communicate with voters about artificial intelligence, framing AI policy as a key contrast issue heading into the 2028 cycle.</description>
-    </item>
-    <item>
-      <title>Political campaigns spent $187 million promoting AI-generated ads in the 2026 midterms. Did they work?</title>
-      <link>https://poynter.org/fact-checking/2026/ai-generated-political-ads-2026-midterm-elections</link>
-      <guid isPermaLink="false">6d45ae43329c7d4f</guid>
-      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Poynter reports that political campaigns spent $187 million promoting AI-generated ads during the 2026 midterm cycle, finding that deepfakes and AI-enhanced imagery became commonplace while campaigns remained cautious about voter backlash and the risks of misleading content.</description>
-    </item>
-    <item>
-      <title>The Midterms Went Direct</title>
-      <link>https://campaigntrend.com/the-midterms-went-direct</link>
-      <guid isPermaLink="false">3ab97ff55361d73e</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
-      <description>Campaign Trend's post-midterm analysis notes that podcasts disproportionately favored winning candidates and that AI chatbots were found citing fake or unofficial campaign websites when voters sought candidate information.</description>
     </item>
   </channel>
 </rss>

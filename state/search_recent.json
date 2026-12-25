@@ -1,6 +1,5 @@
 {
   "runs": {
-    "2026-12-03": [],
     "2026-12-04": [
       "Did Synthetic \"Polls\" Beat Real Surveys in the 2026 Senate Elections? No.",
       "Exclusive: Rep-elect Wiener urges \"very strong action\" on AI in new Congress"
@@ -77,6 +76,11 @@
     ],
     "2026-12-24": [
       "Democrats run against the AI-powered MAGA surveillance state"
+    ],
+    "2026-12-25": [
+      "AI in Indian Elections: Deepfakes, Political Campaigns and Challenges",
+      "Inside the Democrats' AI-powered election protection operation",
+      "Most of the State Senate District 31 candidates are using AI in their campaigns. Here's how and why."
     ]
   },
   "schema_version": 1

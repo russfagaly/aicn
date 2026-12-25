@@ -1,7 +1,78 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T18:30:15Z",
+  "generated_at": "2026-12-25T18:31:39Z",
   "runs": [
+    {
+      "run_id": "2026-12-25",
+      "date": "2026-12-25",
+      "generated_at": "2026-12-25T18:31:39Z",
+      "is_light_run": false,
+      "top_summary": "Democrats deployed an AI-powered election protection operation in 2026, while South Carolina State Senate District 31 candidates across party lines adopted AI tools ranging from grammar checking to image generation. A broad survey of AI use in Indian elections covers personalized outreach, microtargeting, and deepfake deployment by political campaigns.",
+      "item_count": 3,
+      "candidates_reviewed": 5,
+      "rejection_counts": {
+        "no_ai": 1,
+        "wrong_actor": 1
+      },
+      "items": [
+        {
+          "id": "dc625b84fe7182d8",
+          "title": "Inside the Democrats' AI-powered election protection operation",
+          "url": "https://washingtonpost.com/politics/2026/12/22/inside-democrats-ai-powered-election-protection-operation",
+          "source": "Washington Post",
+          "source_domain": "washingtonpost.com",
+          "published": "2026-12-22",
+          "first_seen_run": "2026-12-25",
+          "category": "deployments_studies",
+          "summary": "The Washington Post reports on how Democrats built and ran an AI-powered election protection operation during the 2026 cycle, detailing the program's internal workings and goals.",
+          "why_it_matters": "Provides a concrete look at how a major party committee operationalized AI for election protection \u2014 a relatively under-documented use case compared to advertising or voter contact.",
+          "flags": [
+            "paywalled"
+          ],
+          "discovery": {
+            "method": "search",
+            "source_ref": "broad_web_search",
+            "confidence": "medium"
+          }
+        },
+        {
+          "id": "2aa776b2b410c493",
+          "title": "Most of the State Senate District 31 candidates are using AI in their campaigns. Here's how and why.",
+          "url": "https://postandcourier.com/pee-dee/news/florence-sc-district-31-candidates-ai-campaigns/article_a1462057-bf78-4006-b1af-c5986825fc18.html",
+          "source": "Yahoo News",
+          "source_domain": "postandcourier.com",
+          "published": "2026-12-23",
+          "first_seen_run": "2026-12-25",
+          "category": "deployments_studies",
+          "summary": "Candidates running in South Carolina's State Senate District 31 race described using AI tools for tasks including grammar proofreading and generating campaign images, reflecting bipartisan adoption of AI at the state legislative level.",
+          "why_it_matters": "Illustrates that AI campaign tool adoption has reached down-ballot state legislative races, not just high-profile federal contests.",
+          "flags": [],
+          "discovery": {
+            "method": "search",
+            "source_ref": "broad_web_search",
+            "confidence": "medium"
+          }
+        },
+        {
+          "id": "f2c0b1096705e9a0",
+          "title": "AI in Indian Elections: Deepfakes, Political Campaigns and Challenges",
+          "url": "https://nextias.com/ca/current-affairs/24-12-2026/ai-in-election-campaigns-in-india",
+          "source": "NextIAS",
+          "source_domain": "nextias.com",
+          "published": "2026-12-24",
+          "first_seen_run": "2026-12-25",
+          "category": "analysis_oped",
+          "summary": "NextIAS published an overview of AI use in Indian election campaigns, covering personalized voter outreach, microtargeting techniques, and deepfake deployment, alongside an assessment of challenges to voter autonomy and electoral integrity.",
+          "why_it_matters": "Offers a detailed practitioner-relevant survey of how AI campaign tools \u2014 including synthetic media \u2014 are being used at scale in the world's largest democracy.",
+          "flags": [],
+          "discovery": {
+            "method": "search",
+            "source_ref": "broad_web_search",
+            "confidence": "medium"
+          }
+        }
+      ]
+    },
     {
       "run_id": "2026-12-24",
       "date": "2026-12-24",
@@ -954,59 +1025,6 @@
         "wrong_actor": 1
       },
       "items": []
-    },
-    {
-      "run_id": "2026-11-13",
-      "date": "2026-11-13",
-      "generated_at": "2026-11-13T19:25:32Z",
-      "is_light_run": false,
-      "top_summary": "A Poynter analysis finds political campaigns spent $187 million promoting AI-generated ads in the 2026 midterms, documenting widespread use of deepfakes and AI-enhanced imagery alongside campaign wariness about voter backlash. A separate Campaign Trend piece flags a concrete new wrinkle: AI chatbots are citing fake or unofficial campaign websites, raising integrity questions about how voters encounter candidate information through AI interfaces.",
-      "item_count": 2,
-      "candidates_reviewed": 16,
-      "rejection_counts": {
-        "no_ai": 13,
-        "not_political": 1
-      },
-      "items": [
-        {
-          "id": "6d45ae43329c7d4f",
-          "title": "Political campaigns spent $187 million promoting AI-generated ads in the 2026 midterms. Did they work?",
-          "url": "https://poynter.org/fact-checking/2026/ai-generated-political-ads-2026-midterm-elections",
-          "source": "Poynter",
-          "source_domain": "poynter.org",
-          "published": "2026-11-12",
-          "first_seen_run": "2026-11-13",
-          "category": "deployments_studies",
-          "summary": "Poynter reports that political campaigns spent $187 million promoting AI-generated ads during the 2026 midterm cycle, finding that deepfakes and AI-enhanced imagery became commonplace while campaigns remained cautious about voter backlash and the risks of misleading content.",
-          "why_it_matters": "The $187 million spend figure provides the first concrete scale estimate for AI-generated political advertising in a midterm cycle, giving practitioners a benchmark for how widely the tactic was adopted and at what cost.",
-          "flags": [],
-          "discovery": {
-            "method": "watchlist",
-            "source_ref": "entity:l2",
-            "confidence": "medium"
-          }
-        },
-        {
-          "id": "3ab97ff55361d73e",
-          "title": "The Midterms Went Direct",
-          "url": "https://campaigntrend.com/the-midterms-went-direct",
-          "source": "Campaign Trend",
-          "source_domain": "campaigntrend.com",
-          "published": "2026-11-13",
-          "first_seen_run": "2026-11-13",
-          "category": "analysis_oped",
-          "summary": "Campaign Trend's post-midterm analysis notes that podcasts disproportionately favored winning candidates and that AI chatbots were found citing fake or unofficial campaign websites when voters sought candidate information.",
-          "why_it_matters": "The chatbot-citation finding is a practical warning for campaigns: AI-surfaced misinformation about their own sites can undermine voter contact without any action by the campaign itself.",
-          "flags": [
-            "speculative"
-          ],
-          "discovery": {
-            "method": "feed",
-            "source_ref": "campaign-trend",
-            "confidence": "high"
-          }
-        }
-      ]
     }
   ]
 }

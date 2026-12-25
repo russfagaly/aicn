@@ -399,6 +399,13 @@
     ],
     "last_seen": "2026-07-22"
   },
+  "nextias.com": {
+    "count": 1,
+    "example_urls": [
+      "https://nextias.com/ca/current-affairs/24-12-2026/ai-in-election-campaigns-in-india"
+    ],
+    "last_seen": "2026-12-25"
+  },
   "ngpvan.com": {
     "count": 1,
     "example_urls": [
@@ -455,6 +462,13 @@
       "https://politicalwire.com/2026/11/19/jeffries-staffer-built-an-ai-program-to-monitor-democrats"
     ],
     "last_seen": "2026-11-20"
+  },
+  "postandcourier.com": {
+    "count": 1,
+    "example_urls": [
+      "https://postandcourier.com/pee-dee/news/florence-sc-district-31-candidates-ai-campaigns/article_a1462057-bf78-4006-b1af-c5986825fc18.html"
+    ],
+    "last_seen": "2026-12-25"
   },
   "poynter.org": {
     "count": 1,
@@ -600,12 +614,13 @@
     "last_seen": "2026-07-14"
   },
   "washingtonpost.com": {
-    "count": 2,
+    "count": 3,
     "example_urls": [
       "https://washingtonpost.com/politics/2026/09/25/artificial-intelligence-campaign-ads-midterms/6a63e496-b923-11f1-94cb-d3d8f22a8c8b_story.html",
-      "https://washingtonpost.com/politics/2026/10/24/why-democrats-are-shunning-ai-videos-ads"
+      "https://washingtonpost.com/politics/2026/10/24/why-democrats-are-shunning-ai-videos-ads",
+      "https://washingtonpost.com/politics/2026/12/22/inside-democrats-ai-powered-election-protection-operation"
     ],
-    "last_seen": "2026-10-26"
+    "last_seen": "2026-12-25"
   },
   "washingtonsun.com": {
     "count": 2,
