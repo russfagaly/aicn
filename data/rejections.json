@@ -3,6 +3,70 @@
   "keep_days": 30,
   "rejections": [
     {
+      "run_id": "2026-12-27",
+      "reason": "no_ai",
+      "title": "The president is now in charge of picking the head of the Copyright Office",
+      "url": "https://npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-27",
+      "reason": "no_ai",
+      "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+      "url": "https://npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-27",
+      "reason": "no_ai",
+      "title": "Russian Attack Kills 12 in Ukraine as European Nations Report Incursions",
+      "url": "https://washingtonsun.com/national/russia-ukraine-attacks-european-incursions",
+      "source": "NOTUS",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-27",
+      "reason": "no_ai",
+      "title": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
+      "url": "https://npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-27",
+      "reason": "no_ai",
+      "title": "Post-Trump, we could see the most wide open presidential race in more than a generation",
+      "url": "https://npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-27",
+      "reason": "no_ai",
+      "title": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
+      "url": "https://npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-27",
+      "reason": "no_ai",
+      "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+      "url": "https://npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-27",
+      "reason": "already_covered",
+      "title": "How AI is reshaping poll campaigns",
+      "url": "https://visionias.in/current-affairs/upsc-daily-news-summary/article/2026-12-24/the-hindu/polity-and-governance/how-ai-is-reshaping-poll-campaigns",
+      "source": "The Hindu / VisionIAS",
+      "discovery": "watchlist"
+    },
+    {
       "run_id": "2026-12-26",
       "reason": "wrong_actor",
       "title": "Half of voters who used AI for the midterms say it changed how they voted",
@@ -2321,30 +2385,6 @@
       "url": "https://hngnews.com/nation_world/ap-news-in-brief-at-11-04-p-m-est/article_065573f4-ef1c-5b7a-bdc0-9ea48319e7a6.html",
       "source": "hngnews.com",
       "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-27",
-      "reason": "wrong_actor",
-      "title": "US report warns of Chinese AI persona tactics targeting Taiwan elections",
-      "url": "https://taipeitimes.com/News/front/archives/2026/11/26/2003868404",
-      "source": "Taipei Times",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-27",
-      "reason": "no_ai",
-      "title": "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
-      "url": "https://npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-27",
-      "reason": "no_ai",
-      "title": "The Protect College Sports Act Is the Dred Scott Case of Our Time",
-      "url": "https://washingtonsun.com/perspectives/the-protect-college-sports-act-is-the-dred-scott-case-of-our-time",
-      "source": "NOTUS",
-      "discovery": "feed"
     }
   ]
 }
