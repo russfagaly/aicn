@@ -3,6 +3,94 @@
   "keep_days": 30,
   "rejections": [
     {
+      "run_id": "2026-12-28",
+      "reason": "not_political",
+      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+      "url": "https://npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-28",
+      "reason": "not_political",
+      "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+      "url": "https://npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-28",
+      "reason": "no_ai",
+      "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
+      "url": "https://npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-28",
+      "reason": "no_ai",
+      "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
+      "url": "https://npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-28",
+      "reason": "no_ai",
+      "title": "What are the Trump administration's goals with Cuba?",
+      "url": "https://npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-28",
+      "reason": "no_ai",
+      "title": "The Firm Betting on Voter Beliefs Over Demographics",
+      "url": "https://campaignsandelections.com/industry-news/the-firm-betting-on-voter-beliefs-over-demographics",
+      "source": "Campaigns & Elections",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-28",
+      "reason": "no_ai",
+      "title": "SNAP and Medicaid changes could affect millions. What can the new Congress do?",
+      "url": "https://npr.org/2026/12/28/nx-s1-6045925/snap-and-medicaid-changes-could-affect-millions-what-can-the-new-congress-do",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-28",
+      "reason": "no_ai",
+      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "url": "https://npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-28",
+      "reason": "no_ai",
+      "title": "Homeland Security Says It Will Investigate Loudoun Schools Over Fight",
+      "url": "https://washingtonsun.com/virginia/loudoun-county-schools-fight-homeland-security",
+      "source": "NOTUS",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-28",
+      "reason": "no_ai",
+      "title": "Everything We Know About the US Attack on Cuba",
+      "url": "https://wired.com/story/everything-we-know-about-the-us-attack-on-cuba",
+      "source": "Wired (Politics)",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-28",
+      "reason": "no_ai",
+      "title": "Christa Pike, more botched executions and a firing squad: How death row took center stage in 2026",
+      "url": "https://npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
       "run_id": "2026-12-27",
       "reason": "no_ai",
       "title": "The president is now in charge of picking the head of the Copyright Office",
@@ -2297,94 +2385,6 @@
       "url": "https://npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
       "source": "NPR Politics",
       "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-28",
-      "reason": "wrong_actor",
-      "title": "With Abbott out, what does the future look like for data centers in Texas?",
-      "url": "https://npr.org/2026/11/27/nx-s1-6048749/with-abbott-out-what-does-the-future-look-like-for-data-centers-in-texas",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-28",
-      "reason": "wrong_actor",
-      "title": "Regulations on AI face obstacles in Congress | The Arkansas Democrat - Gazette",
-      "url": "https://nytimes.com/2026/11/26/us/politics/ai-regulation-congress-nvidia.html",
-      "source": "arkansasonline.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-28",
-      "reason": "not_practical",
-      "title": "America most unnerving November since 1963",
-      "url": "https://gillettenewsrecord.com/opinion/columnists/article_b2d07bc3-42ae-4dd8-b5ff-a4c84af2cc3d.html",
-      "source": "gillettenewsrecord.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-28",
-      "reason": "not_political",
-      "title": "Nuclear Progress Amidst Gloomy Political Outlook",
-      "url": "https://ipsnews.net/2026/11/nuclear-progress-amidst-gloomy-political-outlook",
-      "source": "ipsnews.net",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-28",
-      "reason": "not_political",
-      "title": "Is the AI Boom Built on Shaky Ground ?",
-      "url": "https://afr.net/podcasts/a-disciples-view-with-todd-herman/2026/november/is-the-ai-boom-built-on-shaky-ground",
-      "source": "afr.net",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-28",
-      "reason": "not_political",
-      "title": "5.0 Magnitude Earthquake Hits Southern California",
-      "url": "https://washingtonsun.com/us-news/5-0-magnitude-earthquake-hits-southern-california",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-28",
-      "reason": "no_ai",
-      "title": "Week in Politics: Trump's Thanksgiving messaging; Congress' pre-holiday to-do list",
-      "url": "https://npr.org/2026/11/28/nx-s1-6052169/week-in-politics-trumps-thanksgiving-messaging-congress-pre-holiday-to-do-list",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-28",
-      "reason": "no_ai",
-      "title": "New wave of Democratic attorneys general may reshape the justice system",
-      "url": "https://npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-28",
-      "reason": "no_ai",
-      "title": "AP News in Brief at 6 : 04 p . m . EST",
-      "url": "https://thegazette.com/news/national/ap-news-in-brief-at-11-04-p-m-est/article_3c0feda2-ad20-5ba8-98bd-fca6f6643d73.html",
-      "source": "thegazette.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-28",
-      "reason": "no_ai",
-      "title": "AP News in Brief at 12 : 04 a . m . EST",
-      "url": "https://thegazette.com/news/national/ap-news-in-brief-at-11-04-p-m-est/article_c4c33dd2-8a0c-5460-adf1-c7a05cee45ff.html",
-      "source": "thegazette.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-11-28",
-      "reason": "no_ai",
-      "title": "AP News in Brief at 11 : 04 p . m . EST",
-      "url": "https://hngnews.com/nation_world/ap-news-in-brief-at-11-04-p-m-est/article_065573f4-ef1c-5b7a-bdc0-9ea48319e7a6.html",
-      "source": "hngnews.com",
-      "discovery": "search"
     }
   ]
 }
