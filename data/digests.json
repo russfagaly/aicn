@@ -1,7 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T22:10:44Z",
+  "generated_at": "2026-12-29T19:46:43Z",
   "runs": [
+    {
+      "run_id": "2026-12-29",
+      "date": "2026-12-29",
+      "generated_at": "2026-12-29T19:46:43Z",
+      "is_light_run": true,
+      "top_summary": "",
+      "item_count": 0,
+      "candidates_reviewed": 12,
+      "rejection_counts": {
+        "no_ai": 10,
+        "not_political": 1,
+        "wrong_actor": 1
+      },
+      "items": []
+    },
     {
       "run_id": "2026-12-28",
       "date": "2026-12-28",
@@ -1009,21 +1024,6 @@
       "rejection_counts": {
         "no_ai": 14,
         "wrong_actor": 1
-      },
-      "items": []
-    },
-    {
-      "run_id": "2026-11-17",
-      "date": "2026-11-17",
-      "generated_at": "2026-11-17T20:41:14Z",
-      "is_light_run": true,
-      "top_summary": "",
-      "item_count": 0,
-      "candidates_reviewed": 14,
-      "rejection_counts": {
-        "no_ai": 7,
-        "not_political": 1,
-        "wrong_actor": 6
       },
       "items": []
     }

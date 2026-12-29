@@ -3,6 +3,102 @@
   "keep_days": 30,
   "rejections": [
     {
+      "run_id": "2026-12-29",
+      "reason": "wrong_actor",
+      "title": "Getting Government Contracts Is the New Government Efficiency",
+      "url": "https://wired.com/story/expired-tired-wired-government-efficiency-contracts",
+      "source": "Wired (Politics)",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-29",
+      "reason": "not_political",
+      "title": "The Wizards Reportedly Trade Anthony Davis to the Warriors in Blockbuster Deal",
+      "url": "https://washingtonsun.com/sports/wizards-trade-anthony-davis-to-warriors",
+      "source": "NOTUS",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-29",
+      "reason": "no_ai",
+      "title": "Why well-timed Polymarket trades on Cuban strikes raise suspicion of insider trading",
+      "url": "https://npr.org/2026/12/29/nx-s1-6094138/why-well-timed-polymarket-trades-on-cuban-strikes-raise-suspicion-of-insider-trading",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-29",
+      "reason": "no_ai",
+      "title": "What the first Muslim U.S. senator will mean to these American Muslims",
+      "url": "https://npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-29",
+      "reason": "no_ai",
+      "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+      "url": "https://npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-29",
+      "reason": "no_ai",
+      "title": "Trump made his case for Cuba strikes in press conference",
+      "url": "https://npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-29",
+      "reason": "no_ai",
+      "title": "Rep. Nicole Malliotakis, R-N.Y, discusses her support of the U.S. strikes on Cuba",
+      "url": "https://npr.org/2026/12/29/nx-s1-6094079/rep-nicole-malliotakis-r-n-y-discusses-her-support-of-the-u-s-strikes-on-cuba",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-29",
+      "reason": "no_ai",
+      "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+      "url": "https://npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-29",
+      "reason": "no_ai",
+      "title": "Meet the first Hmong American elected to statewide office in the U.S.",
+      "url": "https://npr.org/2026/12/28/nx-s1-6089041/meet-the-first-hmong-american-elected-to-statewide-office-in-the-u-s",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-29",
+      "reason": "no_ai",
+      "title": "Cubans in Florida rejoice, see glimmer of hope in U.S. strike",
+      "url": "https://npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-29",
+      "reason": "no_ai",
+      "title": "Calling the Winner Is Not Enough",
+      "url": "https://campaignsandelections.com/voices/calling-the-winner-is-not-enough",
+      "source": "Campaigns & Elections",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-29",
+      "reason": "no_ai",
+      "title": "4 million Americans lack a vote in Congress. Their delegates want change",
+      "url": "https://npr.org/2026/12/29/nx-s1-6062165/4-million-americans-lack-a-vote-in-congress-their-delegates-want-change",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
       "run_id": "2026-12-28",
       "reason": "not_political",
       "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
@@ -2343,46 +2439,6 @@
       "reason": "no_ai",
       "title": "Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey",
       "url": "https://npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-29",
-      "reason": "not_political",
-      "title": "The Caps Beat the Blues, 4-1, For a Much-Needed Win",
-      "url": "https://washingtonsun.com/sports/capitals/capitals-blues-nov-28",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-29",
-      "reason": "no_ai",
-      "title": "Spaniards vote in contentious election that could see far-right gains",
-      "url": "https://npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-29",
-      "reason": "no_ai",
-      "title": "Politics chat: Is a new era of bipartisanship dawning in Congress?",
-      "url": "https://npr.org/2026/11/29/nx-s1-6053857/politics-chat-is-a-new-era-of-bipartisanship-dawning-in-congress",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-29",
-      "reason": "no_ai",
-      "title": "Did the Democrats Get There First?",
-      "url": "https://michaelamicangelo.substack.com/p/did-the-democrats-get-there-first",
-      "source": "Michael Amicangelo Substack",
-      "discovery": "watchlist"
-    },
-    {
-      "run_id": "2026-11-29",
-      "reason": "no_ai",
-      "title": "5 ways states could expand voting access after Democrats' election gains",
-      "url": "https://npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
       "source": "NPR Politics",
       "discovery": "feed"
     }
