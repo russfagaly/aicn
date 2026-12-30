@@ -3,6 +3,110 @@
   "keep_days": 30,
   "rejections": [
     {
+      "run_id": "2026-12-30",
+      "reason": "wrong_actor",
+      "title": "Congress 'literally can't keep up' with all the AI bills",
+      "url": "https://axios.com/2026/12/26/ai-congress-microsoft-copilot-claude-chatgpt",
+      "source": "Axios",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-30",
+      "reason": "no_ai",
+      "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+      "url": "https://npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-30",
+      "reason": "no_ai",
+      "title": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
+      "url": "https://npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-30",
+      "reason": "no_ai",
+      "title": "Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’",
+      "url": "https://wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy",
+      "source": "Wired (Politics)",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-30",
+      "reason": "no_ai",
+      "title": "Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba",
+      "url": "https://npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-30",
+      "reason": "no_ai",
+      "title": "Over 1,000 small businesses ask new Democrat-led Congress for tariff relief",
+      "url": "https://npr.org/2026/12/30/nx-s1-6054015/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-30",
+      "reason": "no_ai",
+      "title": "Nancy Pelosi Is Retiring. But She’s Not Done Fundraising.",
+      "url": "https://washingtonsun.com/influence/nancy-pelosi-raising-money-pac",
+      "source": "NOTUS",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-30",
+      "reason": "no_ai",
+      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+      "url": "https://npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-30",
+      "reason": "no_ai",
+      "title": "How the social safety net has shrunk under Trump",
+      "url": "https://npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-30",
+      "reason": "no_ai",
+      "title": "Five moments that defined the U.S.-Cuba relationship",
+      "url": "https://npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-30",
+      "reason": "no_ai",
+      "title": "Colorado's lone GOP congressional win could offer insight for future campaigns",
+      "url": "https://npr.org/2026/12/30/nx-s1-6085580/colorados-lone-gop-congressional-win-could-offer-insight-for-future-campaigns",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-30",
+      "reason": "no_ai",
+      "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
+      "url": "https://npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-30",
+      "reason": "no_ai",
+      "title": "A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying",
+      "url": "https://wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying",
+      "source": "Wired (Politics)",
+      "discovery": "feed"
+    },
+    {
       "run_id": "2026-12-29",
       "reason": "wrong_actor",
       "title": "Getting Government Contracts Is the New Government Efficiency",
@@ -2343,102 +2447,6 @@
       "reason": "no_ai",
       "title": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
       "url": "https://npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-30",
-      "reason": "wrong_actor",
-      "title": "Anthropic has found a theoretical way to crack advanced encryption",
-      "url": "https://npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-30",
-      "reason": "no_ai",
-      "title": "What does a Senate majority leader actually do anyway?",
-      "url": "https://npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-30",
-      "reason": "no_ai",
-      "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
-      "url": "https://npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-30",
-      "reason": "no_ai",
-      "title": "Trump Media Is in a World of Trouble",
-      "url": "https://wired.com/story/trump-media-is-in-a-world-of-trouble",
-      "source": "Wired (Politics)",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-30",
-      "reason": "no_ai",
-      "title": "Trump Administration Names RFK Jr. Ally to Temporarily Lead FDA",
-      "url": "https://washingtonsun.com/health/trump-administration-fda-acting-commissioner",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-30",
-      "reason": "no_ai",
-      "title": "Trial over Alabama prison conditions begins Monday",
-      "url": "https://npr.org/2026/11/30/nx-s1-6051550/trial-over-alabama-prison-conditions-begins-monday",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-30",
-      "reason": "no_ai",
-      "title": "These identical twins are making history, with one replacing the other in Congress",
-      "url": "https://npr.org/2026/11/30/nx-s1-6043189/trever-nehls-troy-nehls-congress-twins",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-30",
-      "reason": "no_ai",
-      "title": "The future of abortion policy in Texas",
-      "url": "https://npr.org/2026/11/30/nx-s1-6039271/the-future-of-abortion-policy-in-texas",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-30",
-      "reason": "no_ai",
-      "title": "The Supreme Court case that could change America's gun laws",
-      "url": "https://npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-30",
-      "reason": "no_ai",
-      "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
-      "url": "https://npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-30",
-      "reason": "no_ai",
-      "title": "GOP Investigations of ActBlue Face Uncertain Future",
-      "url": "https://campaignsandelections.com/industry-news/gop-investigations-of-actblue-face-uncertain-future",
-      "source": "Campaigns & Elections",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-11-30",
-      "reason": "no_ai",
-      "title": "Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey",
-      "url": "https://npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations",
       "source": "NPR Politics",
       "discovery": "feed"
     }

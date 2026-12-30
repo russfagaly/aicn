@@ -1,7 +1,58 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T19:46:43Z",
+  "generated_at": "2026-12-30T23:27:07Z",
   "runs": [
+    {
+      "run_id": "2026-12-30",
+      "date": "2026-12-30",
+      "generated_at": "2026-12-30T23:27:07Z",
+      "is_light_run": false,
+      "top_summary": "A year-end roundup from Campaign Trend's Eric Wilson brings back guests to review 2026 developments in AI polling, campaign chatbots, and ad spending, offering a practitioner-oriented recap heading into 2027. The Campaigns & Elections piece on the business of politics in 2027 touches on AI's emerging role in the cycle ahead. Congressional AI legislation remains a background theme but falls outside campaign-tool coverage.",
+      "item_count": 2,
+      "candidates_reviewed": 15,
+      "rejection_counts": {
+        "no_ai": 12,
+        "wrong_actor": 1
+      },
+      "items": [
+        {
+          "id": "b1814b1755e3220d",
+          "title": "The Year the Money Broke Records and AI Showed Up on the Ballot",
+          "url": "https://campaigntrend.com/the-year-the-money-broke-records-and-ai-showed-up-on-the-ballot",
+          "source": "Campaign Trend",
+          "source_domain": "campaigntrend.com",
+          "published": "2026-12-30",
+          "first_seen_run": "2026-12-30",
+          "category": "analysis_oped",
+          "summary": "Campaign Trend's Eric Wilson revisits 2026 campaign AI developments with returning guests, covering AI polling (synthetic respondents), chatbot voter contact, and campaign ad spending in a year-end recap framing the landscape for 2027.",
+          "why_it_matters": "A practitioner-focused synthesis of what AI tools actually moved the needle in the 2026 cycle gives digital directors a quick reference for where the field stands entering the next campaign season.",
+          "flags": [],
+          "discovery": {
+            "method": "feed",
+            "source_ref": "campaign-trend",
+            "confidence": "high"
+          }
+        },
+        {
+          "id": "0a9cf1f9b13751ae",
+          "title": "Three Big Questions for the Business of Politics in 2027",
+          "url": "https://campaignsandelections.com/industry-news/three-big-questions-for-the-business-of-politics-in-2027",
+          "source": "Campaigns & Elections",
+          "source_domain": "campaignsandelections.com",
+          "published": "2026-12-30",
+          "first_seen_run": "2026-12-30",
+          "category": "analysis_oped",
+          "summary": "Campaigns & Elections outlines three major open questions for political professionals heading into 2027, with AI's role in campaign operations and the approaching 2028 presidential primary cycle among the focal concerns.",
+          "why_it_matters": "Trade-press framing of unresolved practitioner questions can shape where campaign vendors and consultants direct investment in the near term.",
+          "flags": [],
+          "discovery": {
+            "method": "feed",
+            "source_ref": "campaigns-and-elections",
+            "confidence": "high"
+          }
+        }
+      ]
+    },
     {
       "run_id": "2026-12-29",
       "date": "2026-12-29",
@@ -1012,20 +1063,6 @@
           }
         }
       ]
-    },
-    {
-      "run_id": "2026-11-18",
-      "date": "2026-11-18",
-      "generated_at": "2026-11-18T20:13:17Z",
-      "is_light_run": true,
-      "top_summary": "",
-      "item_count": 0,
-      "candidates_reviewed": 15,
-      "rejection_counts": {
-        "no_ai": 14,
-        "wrong_actor": 1
-      },
-      "items": []
     }
   ]
 }
