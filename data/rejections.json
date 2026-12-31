@@ -3,6 +3,174 @@
   "keep_days": 30,
   "rejections": [
     {
+      "run_id": "2026-12-31",
+      "reason": "wrong_actor",
+      "title": "Big Tech CEOs Summoned Before Congress Over AI Risks – NaturalNews . com",
+      "url": "https://naturalnews.com/2026-12-30-big-tech-ceo-summoned-over-ai-risks.html",
+      "source": "naturalnews.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "not_practical",
+      "title": "Year in Review : iTechPost 10 Best Articles of 2026",
+      "url": "https://itechpost.com/articles/238145/20261231/year-review-itechposts-10-best-articles-2026.htm",
+      "source": "itechpost.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "not_practical",
+      "title": "What were watching for in 2027 : From the Politics Desk",
+      "url": "https://nbcnews.com/politics/politics-news/what-to-watch-for-2027-politics-desk-rcna615203",
+      "source": "nbcnews.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "not_practical",
+      "title": "2026 was the year that AI became impossible to ignore",
+      "url": "https://npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "not_political",
+      "title": "NY Times Wants PRC To Act On AI Doom » Pirate Cove",
+      "url": "https://thepiratescove.us/2026/12/31/ny-times-wants-prc-to-act-on-ai-doom",
+      "source": "thepiratescove.us",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "no_ai",
+      "title": "With few federal or state rules on kratom, counties make their own",
+      "url": "https://npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "no_ai",
+      "title": "What to expect with the 120th Congress , led by Democrats",
+      "url": "https://wcvb.com/article/what-to-expect-with-the-120th-congress-led-by-democrats/74819026",
+      "source": "wcvb.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "no_ai",
+      "title": "Trump Signs Aviation Safety Bill Championed by Families of DCA Crash Victims",
+      "url": "https://washingtonsun.com/whitehouse/trump-aviation-bill-rotor-act-dca",
+      "source": "NOTUS",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "no_ai",
+      "title": "The Global Figures Who Shaped the Year",
+      "url": "https://foreignpolicy.com/2026/12/25/profiles-best-metreweli-ghalibaf-mcgurk-aoc-sarah-rogers",
+      "source": "foreignpolicy.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "no_ai",
+      "title": "Soundbites : David Barklage on Missouri Politics in 2027",
+      "url": "https://themissouritimes.com/soundbites-david-barklage-on-missouri-politics-in-2027",
+      "source": "themissouritimes.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "no_ai",
+      "title": "STATE BRIEFS : Prosecutors , victim advocates urge California Supreme Court to bar Newsom nominee from death - row clemency vote | News",
+      "url": "https://ivpressonline.com/news/state-briefs-prosecutors-victims-advocates-urge-california-supreme-court-to-bar-newsom-nominee-from-death/article_f3569f2f-51b4-4a39-b6f1-bf1c64576eb6.html",
+      "source": "ivpressonline.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "no_ai",
+      "title": "Rep . Ro Khanna to court Black voters in South Carolina as he mulls likely presidential bid",
+      "url": "https://abcnews.com/Politics/rep-ro-khanna-court-black-voters-south-carolina/story?id=139245806",
+      "source": "abcnews.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "no_ai",
+      "title": "Presidential Hopefuls Target Prediction Markets for 2028 Attacks",
+      "url": "https://politico.com/news/2026/12/30/prediction-markets-2028-contenders-criticism-01221346",
+      "source": "businessinsider.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "no_ai",
+      "title": "Politics - HITS FM",
+      "url": "https://hitsfm.net/politics/608e0c50b3431fa652dc06737676e17a",
+      "source": "hitsfm.net",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "no_ai",
+      "title": "Media Monitor : L . A . Times finds California voters wary , uncertain as Becerra prepares to take office",
+      "url": "https://newsroomamerica.com/a/Rk4lmL6HLSeHUWADdMKip1A1mNx/media-monitor-l-a-times-finds-california-voters-wary-uncertain-as-becerra.html",
+      "source": "newsroomamerica.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "no_ai",
+      "title": "I study war for a living . Here why Im hopeful about 2027 | Conflict",
+      "url": "https://aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027",
+      "source": "aljazeera.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "no_ai",
+      "title": "Democrats who campaigned on affordability lay out 2027 plans on wages and housing",
+      "url": "https://kake.com/news/national/democrats-who-campaigned-on-affordability-lay-out-2027-plans-on-wages-and-housing/article_d5858619-4f6d-46d5-9dea-0c2bfdde275e.html",
+      "source": "kake.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "no_ai",
+      "title": "Climate Connection : New Year Ambitions - Daily Sitka Sentinel",
+      "url": "https://sitkasentinel.com/stories/climate-connection-new-years-ambitions,196468",
+      "source": "sitkasentinel.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "no_ai",
+      "title": "Above The Law 2026 Lawyer Of The Year Contest : The Finalists !",
+      "url": "https://abovethelaw.com/2026/12/above-the-laws-2026-lawyer-of-the-year-contest-the-finalists",
+      "source": "abovethelaw.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "no_ai",
+      "title": "Abdul El - Sayed Puts RFK Jr . On Notice as Senate Committees Revealed",
+      "url": "https://newsweek.com/abdul-el-sayed-puts-rfk-jr-on-notice-as-senate-committees-revealed-12890684",
+      "source": "newsweek.com",
+      "discovery": "search"
+    },
+    {
+      "run_id": "2026-12-31",
+      "reason": "no_ai",
+      "title": "2026 : The Year America Celebrated Its Past and Mortgaged Its Future",
+      "url": "https://patriotpost.us/opinion/1003936-2026-the-year-america-celebrated-its-past-and-mortgaged-its-future",
+      "source": "patriotpost.us",
+      "discovery": "search"
+    },
+    {
       "run_id": "2026-12-30",
       "reason": "wrong_actor",
       "title": "Congress 'literally can't keep up' with all the AI bills",

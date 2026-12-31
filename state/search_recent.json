@@ -1,11 +1,5 @@
 {
   "runs": {
-    "2026-12-09": [
-      "Democrats risk getting frozen out on AI",
-      "Measuring Generative AI Content in Political Campaigns: Evidence of Rising Adoption and Non-Disclosure",
-      "Swayable + TargetSmart: Deeper Data Behind Every Test",
-      "The AI Super PAC Using AIPAC's Playbook to Fund Democrats"
-    ],
     "2026-12-10": [
       "Can AI join the political focus group? A Yale study weighs the risks",
       "Exclusive: Rep-elect Wiener urges \"very strong action\" on AI in new Congress",
@@ -75,7 +69,8 @@
     "2026-12-29": [],
     "2026-12-30": [
       "Congress 'literally can't keep up' with all the AI bills"
-    ]
+    ],
+    "2026-12-31": []
   },
   "schema_version": 1
 }
