@@ -3,6 +3,46 @@
   "keep_days": 30,
   "rejections": [
     {
+      "run_id": "2027-01-01",
+      "reason": "no_ai",
+      "title": "Trump’s Intelligence Officials Make the Case to Congress for Cuba Strikes",
+      "url": "https://washingtonsun.com/congress/trumps-intelligence-officials-congress-cuba-strikes",
+      "source": "NOTUS",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2027-01-01",
+      "reason": "no_ai",
+      "title": "Federal panel approves Trump's D.C. golf course plans and advances other pet projects",
+      "url": "https://npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2027-01-01",
+      "reason": "no_ai",
+      "title": "EPA head to serve as acting U.S. ambassador to the U.N.",
+      "url": "https://npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2027-01-01",
+      "reason": "no_ai",
+      "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+      "url": "https://npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
+      "run_id": "2027-01-01",
+      "reason": "no_ai",
+      "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+      "url": "https://npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+      "source": "NPR Politics",
+      "discovery": "feed"
+    },
+    {
       "run_id": "2026-12-31",
       "reason": "wrong_actor",
       "title": "Big Tech CEOs Summoned Before Congress Over AI Risks – NaturalNews . com",
@@ -2423,198 +2463,6 @@
       "reason": "no_ai",
       "title": "'The Havana Syndrome' authors detail mysterious attacks on U.S. diplomats and spies",
       "url": "https://npr.org/2026/12/02/nx-s1-6054029/the-havana-syndrome-authors-detail-mysterious-attacks-on-u-s-diplomats-and-spies",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "wrong_actor",
-      "title": "Nvidia  bulldog  lawyer ran $10 million lobbying push for chip sales to China , overruling national security concerns",
-      "url": "https://cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying",
-      "source": "cbsnews.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "wrong_actor",
-      "title": "Congress Wants to Know What Jensen Huang Knew, and When",
-      "url": "https://wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when",
-      "source": "Wired (Politics)",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "not_political",
-      "title": "Turn Your Best Prompts Into AI Skills",
-      "url": "https://campaigntrend.com/turn-your-best-prompts-into-ai-skills",
-      "source": "Campaign Trend",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "Why a scrappy 2028 primary will help the Democratic Party",
-      "url": "https://dailykos.com/stories/2026/12/1/800136262/elections/scrappy-2028-primary-help-democrats",
-      "source": "dailykos.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
-      "url": "https://npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "What an Early Vote Is Worth to a Campaign",
-      "url": "https://campaignsandelections.com/voices/what-an-early-vote-is-worth-to-a-campaign",
-      "source": "Campaigns & Elections",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "Warren Buffett , legendary investor , dies at 96 - LocalNews8 . com",
-      "url": "https://localnews8.com/news/local-news/2026/12/01/warren-buffett-legendary-investor-dies-at-96",
-      "source": "localnews8.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "Vance tells Republicans to  stop licking our wound after losses and to address economic insecurity",
-      "url": "https://ksat.com/news/politics/2026/12/01/vance-tells-republicans-to-stop-licking-our-wounds-after-losses-and-to-address-economic-insecurity",
-      "source": "ksat.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "Vance tells Republicans to  stop licking our wound after losses",
-      "url": "https://wyff4.com/article/vance-alabama-college-speech-republicans/74581320",
-      "source": "wyff4.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "Vance lays out early 2028 pitch , signaling path beyond Trump",
-      "url": "https://hot96.com/2026/12/01/vance-lays-out-early-2028-pitch-signaling-path-beyond-trump",
-      "source": "hot96.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "Ups and downs for Chairman Xi",
-      "url": "https://batonrougepost.com/news/279476155/ups-and-downs-for-chairman-xi",
-      "source": "batonrougepost.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "Supreme Court justices seem split over fine for a beer-carrying plane in Alaska",
-      "url": "https://npr.org/2026/12/01/nx-s1-6060224/supreme-court-alaska-beer-plane-fine",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "Supreme Court  tackles its latest gun controversy in test of AR-15-style weapon bans",
-      "url": "https://npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "Starting Gun Fires in Race to Succeed Schumer",
-      "url": "https://washingtonsun.com/congress/chuck-schumer-race-successor-majority-leader-2028",
-      "source": "NOTUS",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "Senate Dems to pick majority leader. And, SCOTUS to weigh gun law case",
-      "url": "https://npr.org/2026/12/01/g-s1-156305/up-first-newsletter-senate-democrats-schumer-van-hollen-jensen-huang-faa-gun-control",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "Senate Democrats go with Schumer over Van Hollen for majority leader",
-      "url": "https://npr.org/2026/12/01/nx-s1-6058295/senate-democrats-go-with-schumer-over-van-hollen-for-majority-leader",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "Run for Something President and Co-Founder to Step Down Next Year",
-      "url": "https://campaignsandelections.com/industry-news/run-for-something-president-and-co-founder-to-step-down-next-year",
-      "source": "Campaigns & Elections",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "House sends sweeping permitting bill that's split environmentalists to Trump's desk",
-      "url": "https://npr.org/2026/12/01/nx-s1-6060144/house-permitting-reform-bill-baaja",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "Following Historic Midterm Organizing Effort, NGP VAN Launches \"Organizing Academy\" to Invest in Next Generation of Democratic Organizers",
-      "url": "https://prnewswire.com/news-releases/following-historic-midterm-organizing-effort-ngp-van-launches-organizing-academy-to-invest-in-next-generation-of-democratic-organizers-302933773.html",
-      "source": "PR Newswire",
-      "discovery": "watchlist"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "Deputy chief of staff to Harry Reid discusses the vote on Democratic Senate leadership",
-      "url": "https://npr.org/2026/12/01/nx-s1-6060138/deputy-chief-of-staff-to-harry-reid-discusses-the-vote-on-democratic-senate-leadership",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "Chuck Schumer elected Senate majority leader",
-      "url": "https://npr.org/2026/12/01/nx-s1-6060276/chuck-schumer-elected-senate-majority-leader",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "China : Why Xi Jinping Purged Chen Jining",
-      "url": "https://foreignpolicy.com/2026/12/01/china-xi-jinping-purge-chen-jining-ccp-politburo-paranoia",
-      "source": "foreignpolicy.com",
-      "discovery": "search"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
-      "url": "https://npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
-      "source": "NPR Politics",
-      "discovery": "feed"
-    },
-    {
-      "run_id": "2026-12-02",
-      "reason": "no_ai",
-      "title": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
-      "url": "https://npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
       "source": "NPR Politics",
       "discovery": "feed"
     }

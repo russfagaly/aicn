@@ -5,7 +5,7 @@
     <link>https://russfagaly.github.io/aicn/</link>
     <atom:link href="https://russfagaly.github.io/aicn/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A tracker of AI use in political campaigns, elections, and advocacy.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 19:41:58 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:37:45 GMT</lastBuildDate>
     <item>
       <title>The Year the Money Broke Records and AI Showed Up on the Ballot</title>
       <link>https://campaigntrend.com/the-year-the-money-broke-records-and-ai-showed-up-on-the-ballot</link>
@@ -159,20 +159,6 @@
       <guid isPermaLink="false">32c1f7fd8e6ac458</guid>
       <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
       <description>An arXiv preprint titled 'Measuring Generative AI Content in Political Campaigns: Evidence of Rising Adoption and Non-Disclosure' presents empirical evidence that campaigns are increasingly using generative AI to produce content while largely failing to disclose that use.</description>
-    </item>
-    <item>
-      <title>Jeffries Staffer Built an AI Program to Monitor Democrats</title>
-      <link>https://politicalwire.com/2026/11/19/jeffries-staffer-built-an-ai-program-to-monitor-democrats</link>
-      <guid isPermaLink="false">9849536ae3a98ee5</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A staffer in House Minority Leader Hakeem Jeffries' office built and operated a custom AI-powered program called 'Caucus Pulse' designed to surveil and monitor various factions within the Democratic caucus.</description>
-    </item>
-    <item>
-      <title>Money Couldn’t Buy The Midterms</title>
-      <link>https://campaigntrend.com/money-couldnt-buy-the-midterms</link>
-      <guid isPermaLink="false">236f0c7829390c39</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A Campaign Trend analysis of 2026 midterm ad spending — which topped $12 billion — includes a discussion of chatbots' hidden bias as a factor in the political information environment.</description>
     </item>
   </channel>
 </rss>
